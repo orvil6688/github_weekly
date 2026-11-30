@@ -374,6 +374,81 @@
       "week": "2026-W48",
       "full_name": "HKUDS/CLI-Anything",
       "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "zhouxiaoka/autoclip",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "mvanhorn/last30days-skill",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "Tracer-Cloud/opensre",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "we-promise/sure",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "INK-Q/agy-fast",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "n8n-io/nod",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "JuliusBrussee/caveman",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "coreyhaines31/marketingskills",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "jingyaogong/minimind",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "obra/superpowers",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "cathrynlavery/diagram-design",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "mjmirza/app-store-compliance",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "pierridotite/mobile-agent-testers",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "openvinotoolkit/openvino",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W49",
+      "full_name": "a2ui-project/a2ui",
+      "tier": "quick"
     }
   ]
 }

@@ -1,0 +1,863 @@
+{
+  "period": "2026-W49",
+  "period_type": "weekly",
+  "generated_at": "2026-11-30T16:22:33+08:00",
+  "coverage": {
+    "from": "2026-11-23",
+    "to": "2026-11-30"
+  },
+  "source": "trending",
+  "candidate_count": 111,
+  "excluded_count": 9,
+  "projects": [
+    {
+      "rank": 1,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "本地網頁小工具"
+      ],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 1,
+        "matched_interest": null,
+        "composite": 91.0,
+        "age_days": 510,
+        "stars_per_day": 37,
+        "momentum": 5298,
+        "momentum_est": false
+      },
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description_raw": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一個連結，一鍵出片。開源 AI 影片剪輯桌面工具，將播客、訪談、課程等長影片自動剪成短影片，生成字幕、封面和釋出文案，適配抖音、小紅書、TikTok、Reels 與 YouTube Shorts。",
+      "language": "Python",
+      "license": "MIT",
+      "stars_total": 18978,
+      "stars_this_week": 5298,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 83,
+        "last_push_days": 0,
+        "commits_30d": 363,
+        "open_issues": 37,
+        "contributors": 13,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "開源免費的 AI 長影片自動剪輯短影音桌面軟體。",
+        "problem": "傳統將長影片或直播剪輯成短影音需要大量人工挑選片段、調整畫面比例與聽寫字幕。AutoClip 能自動識別精華片段，完成畫面裁切與字幕生成。",
+        "features": [
+          "自動挑選影片重點並產生帶字幕與封面的短影片",
+          "提供 AI 風格複製器，可一鍵複製熱門短影音的字幕與字體樣式",
+          "內建 MCP 功能，可與 Claude Code 等 AI 代理 串接進行自動化控制"
+        ],
+        "audience": "影片創作者、社羣小編、遊戲實況主，以及希望透過 AI 代理 自動化剪輯流程的人。",
+        "getting_started": "前往 GitHub Releases 頁面下載 Windows 版本的安裝檔（.exe），安裝後打開桌面軟體，貼上影片連結或匯入本地檔案即可開始剪輯。",
+        "tech_stack": "Python, TypeScript, JavaScript, Tauri, Whisper, MCP",
+        "why_trending": "主打免費開源、在地端執行免訂閱費，且支援與 Claude Code 等 AI 代理 整合的 MCP 功能。"
+      },
+      "practicality": {
+        "difficulty": 1,
+        "windows_ok": "yes",
+        "needs_gpu": "optional",
+        "needs_paid_api": "optional",
+        "needs_coding": "none",
+        "verdict": "適合非工程師使用，有現成的 Windows 桌面程式，安裝後就能直接點擊操作。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "利用專案內建的 MCP 功能，讓你在 Claude Code 中直接指示 AI 代理 讀取指定影片檔，自動進行精華剪輯與字幕輸出。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "撰寫 Python 自動化腳本監控特定資料夾，當有新影片匯入時自動觸發剪輯流程並整理輸出檔案。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能根據人類指令自動理解任務、規劃步驟並操控軟體執行動作的 AI 系統。"
+        },
+        {
+          "term": "MCP",
+          "explain": "一種讓 AI 模型與外部應用程式或工具互相連線溝通的標準協定。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "版權",
+          "scope": "不當使用",
+          "note": "若下載並剪輯未經授權的影音或直播內容進行公開發布，可能面臨侵權法律風險。"
+        }
+      ],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "這款軟體提供簡單好用的 Windows 桌面介面，且支援 MCP 協定，能完美結合你平時使用的 Claude Code 來達成自動化影音剪輯。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": true
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【版權｜不當使用】若下載並剪輯未經授權的影音或直播內容進行公開發布，可能面臨侵權法律風險。\n\n# 任務：試用 GitHub 專案 zhouxiaoka/autoclip\n\n專案網址：https://github.com/zhouxiaoka/autoclip\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：下載並安裝 Windows 桌面程式，貼上一段影片連結並成功匯出一支帶有字幕的短影音。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\autoclip` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/zhouxiaoka/autoclip.git \"D:\\sandbox\\autoclip\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 2,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "Python 自動化與 bot"
+      ],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 2,
+        "matched_interest": null,
+        "composite": 93.0,
+        "age_days": 310,
+        "stars_per_day": 251,
+        "momentum": 4898,
+        "momentum_est": false
+      },
+      "category": "資料與爬蟲",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description_raw": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "license": "MIT",
+      "stars_total": 77753,
+      "stars_this_week": 4898,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 89,
+        "last_push_days": 0,
+        "commits_30d": 242,
+        "open_issues": 36,
+        "contributors": 190,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "為 AI 代理設計的全網熱門話題與人氣動態搜尋工具",
+        "problem": "傳統搜尋引擎往往優先顯示經過 SEO 優化的文章或舊資訊，無法即時反應最近一個月社羣發酵的真實討論。本專案透過統整各平台的按讚與互動數，讓使用者能在幾秒鐘內掌握特定主題或人物在過去 30 天內的最新社羣動態與實質變化。",
+        "features": [
+          "同時搜尋 Reddit、X (Twitter)、YouTube、TikTok 等多個平台近 30 天的熱門討論",
+          "依據按讚、點閱率與預測市場資金等真實互動數據進行排序",
+          "支援直接整合至 Claude Code 等工具中，輸入指令即可自動生成總結報告"
+        ],
+        "audience": "經常需要研究最新 AI 趨勢、調查特定人物或企業近況，且平常使用 Claude Code 的使用者。",
+        "getting_started": "如果您正使用 Claude Code，只需在工具中新增並安裝此外掛，安裝完成後輸入斜線指令 `/last30days` 加上您想查詢的主題或人名即可運作。",
+        "tech_stack": "Python, Claude Code Skill API",
+        "why_trending": "結合 AI 代理熱潮與即時跨平台社羣資料檢索的需求，解決傳統搜尋引擎找不到社羣真實討論的問題。"
+      },
+      "practicality": {
+        "difficulty": 1,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "optional",
+        "needs_coding": "none",
+        "verdict": "對於已經在使用 Claude Code 的非工程師來說，安裝簡單且非常實用。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "透過 Claude Code 搭配此工具，快速追蹤最近 30 天內最新發布的 AI 代理套件與社羣討論，作為開發新小工具的點子來源。"
+        },
+        {
+          "interest": "網頁爬蟲與資料擷取",
+          "idea": "利用其整合跨平台資料與排序的邏輯，了解如何將 Reddit 或 GitHub 的熱門數據匯總成報告，省去自己寫爬蟲整合各大平台 API 的時間。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能夠自主接收指令、規劃步驟並調用外部工具來完成任務的 AI 系統。"
+        },
+        {
+          "term": "SEO",
+          "explain": "搜尋引擎最佳化，指透過調整網頁內容讓搜尋引擎優先排在較前位置的技術。"
+        },
+        {
+          "term": "Claude Code",
+          "explain": "Anthropic 開發的指令列 AI 輔助軟體，能協助使用者進行程式開發與自動化操作。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "隱私",
+          "scope": "不當使用",
+          "note": "若用於搜集特定個人未公開或過度細節的數位足跡，可能引發個人隱私疑慮。"
+        },
+        {
+          "type": "資安",
+          "scope": "不當使用",
+          "note": "若授權專案讀取個人登入狀態的瀏覽器 Cookie 或帳號憑證以爬取封閉社羣，存在憑證遭誤用或外洩的風險。"
+        }
+      ],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "讀者已經在使用 Claude Code，此專案可直接作為外掛載入，無需編寫程式碼即可大幅提升資料收集與 AI 工具資訊追蹤的效率。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": true
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【隱私｜不當使用】若用於搜集特定個人未公開或過度細節的數位足跡，可能引發個人隱私疑慮。\n- 【資安｜不當使用】若授權專案讀取個人登入狀態的瀏覽器 Cookie 或帳號憑證以爬取封閉社羣，存在憑證遭誤用或外洩的風險。\n\n# 任務：試用 GitHub 專案 mvanhorn/last30days-skill\n\n專案網址：https://github.com/mvanhorn/last30days-skill\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：在 Claude Code 中安裝外掛後執行 `/last30days Peter Steinberger`，成功產出包含該人物近 30 天動態與跨平台數據的整合報告。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\last30days-skill` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/mvanhorn/last30days-skill.git \"D:\\sandbox\\last30days-skill\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 3,
+      "slot": "domain",
+      "matched_interest": "AI agent 與 LLM 工具",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 65,
+        "matched_interest": "AI agent 與 LLM 工具",
+        "composite": 92.1,
+        "age_days": 321,
+        "stars_per_day": 52,
+        "momentum": 2163,
+        "momentum_est": true
+      },
+      "category": "系統與基礎建設",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description_raw": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars_total": 16816,
+      "stars_this_week": null,
+      "stars_this_week_est": 2163,
+      "health": {
+        "score": 96,
+        "last_push_days": 0,
+        "commits_30d": 105,
+        "open_issues": 51,
+        "contributors": 364,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "自動調查並修復程式碼 CI/CD 失敗問題的開源 AI 代理工具。",
+        "problem": "當程式碼自動測試（CI/CD）失敗時，系統通常只會警告失敗卻不說明具體原因。開發者常需花費大量時間翻閱日誌找出故障主因。這個專案能自動分析測試日誌、推導問題根源並直接提交修復方案。",
+        "features": [
+          "自動分析與修復 CI/CD：自動讀取失敗日誌、驗證假設並將修復推送到 Git 分支供審核。",
+          "整合多種雲端監控工具：支援連接 Grafana、Datadog、Kubernetes、AWS 等 60 多種服務系統。",
+          "多種使用介面：提供互動式命令列、單指令發問以及可嵌入個人專案的 Python API。"
+        ],
+        "audience": "DevOps 工程師、SRE（網站可靠性工程師）與維護自動化部署流程的開發團隊。",
+        "getting_started": "在 Windows 開啟 PowerShell 執行官方安裝腳本，安裝完畢後輸入 `opensre` 即可開啟互動介面登入並開始使用。",
+        "tech_stack": "Python",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": 3,
+        "windows_ok": "yes",
+        "needs_gpu": "optional",
+        "needs_paid_api": "optional",
+        "needs_coding": "light",
+        "verdict": "此工具專為伺服器維運與 CI/CD 設計，若非維護團隊測試流程，非工程師一般無需安裝。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "透過 OpenSRE 提供的 Python API，將其 AI 代理能力整合進你用 Claude Code 開發的 Python 自動化腳本中，協助分析與讀取系統日誌。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "結合 Python API 與 Telegram Bot，當個人服務發生異常時，由 AI 代理自動檢視失敗紀錄並將分析報告發送到通訊軟體中。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "CI/CD",
+          "explain": "持續整合與持續部署的縮寫，指程式碼自動進行測試、編譯與發布的自動化流程。"
+        },
+        {
+          "term": "DevOps",
+          "explain": "結合軟體開發（Development）與 IT 營運（Operations）的技術方法與工作模式。"
+        },
+        {
+          "term": "SRE",
+          "explain": "網站可靠性工程（Site Reliability Engineering），運用程式開發方式來確保大型系統穩定運作。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "若選擇連接 Anthropic 或 OpenAI 等付費 LLM API，頻繁呼叫可能會產生額外 API 費用。"
+        },
+        {
+          "type": "資安",
+          "scope": "主要用途",
+          "note": "該工具具備自動修復與發送程式碼的權限，若設定權限過大可能非預期地變更線上環境或專案庫。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "專案主要針對團隊的 CI/CD 與雲端維運進行自動化維修，與你目前開發的網頁小工具與 userscript 背景關聯度較低。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 3 但寫程式需求為 light",
+          "主要用途有資安風險"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【費用｜主要用途】若選擇連接 Anthropic 或 OpenAI 等付費 LLM API，頻繁呼叫可能會產生額外 API 費用。\n- 【資安｜主要用途】該工具具備自動修復與發送程式碼的權限，若設定權限過大可能非預期地變更線上環境或專案庫。\n\n# 任務：試用 GitHub 專案 Tracer-Cloud/opensre\n\n專案網址：https://github.com/Tracer-Cloud/opensre\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：在終端機執行 `opensre ask \"why is checkout-api slow?\"`，應該會看到 AI 代理分析問題並在畫面上回傳診斷結果與回答。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\opensre` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/Tracer-Cloud/opensre.git \"D:\\sandbox\\opensre\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 4,
+      "slot": "domain",
+      "matched_interest": "股票與量化交易",
+      "interests": [
+        "股票與量化交易"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 16,
+        "matched_interest": "股票與量化交易",
+        "composite": 79.6,
+        "age_days": 495,
+        "stars_per_day": 37,
+        "momentum": 1190,
+        "momentum_est": false
+      },
+      "category": "金融與交易",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "description_raw": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "license": "AGPL-3.0",
+      "stars_total": 18495,
+      "stars_this_week": 1190,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 87,
+        "last_push_days": 0,
+        "commits_30d": 547,
+        "open_issues": 1211,
+        "contributors": 453,
+        "flags": [
+          "issue 堆積"
+        ]
+      },
+      "intro": {
+        "one_liner": "開源且可自行架設的個人財務與資產管理工具",
+        "problem": "許多人想管理個人資產與收支，但市面上的記帳軟體多需訂閱費用或有隱私疑慮。這個專案提供一套完整且開源的資產管理系統，讓使用者能自主掌控財務資料。",
+        "features": [
+          "提供資產淨值與現金流追蹤儀表板",
+          "支援使用 Docker 或雲端平台一鍵部署",
+          "可串接大語言模型等 AI 代理進行財務數據問答"
+        ],
+        "audience": "希望自主控管財務資料、尋求免費且強大記帳系統的使用者",
+        "getting_started": "可以使用 PikaPods 或 Render 等雲端服務點擊一鍵安裝，或是照著官方 Docker 文件在電腦上部署。",
+        "tech_stack": "Ruby, PostgreSQL, Redis, Docker",
+        "why_trending": "承接先前熱門開源專案 Maybe Finance 的社羣維護版本，具備現代化介面與 AI 功能而受到關注。"
+      },
+      "practicality": {
+        "difficulty": 3,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "optional",
+        "needs_coding": "none",
+        "verdict": "若使用雲端一鍵部署非常簡單，但若要在本地 Windows 環境運行需學習 Docker 操作。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "在系統中設定 AI 代理功能並串接 API，讓你可以用自然語言對自己的財務狀況提問，例如查詢月支出趨勢。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "利用專案提供的 API，撰寫 Python bot 自動將銀行交易紀錄或匯率數據同步匯入系統中。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "Docker",
+          "explain": "一種能將應用程式及其執行環境打包起來，讓軟體能在任何電腦上快速運行的軟體工具。"
+        },
+        {
+          "term": "AI 代理",
+          "explain": "能夠理解指令、主動規劃並幫忙處理特定任務或分析資料的 AI 程式。"
+        },
+        {
+          "term": "PostgreSQL",
+          "explain": "一種常見且穩定的開源資料庫系統，用來安全地儲存應用程式的資料。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "隱私",
+          "scope": "主要用途",
+          "note": "系統記錄真實財務資料，若部署於公開網路且未妥善設定安全防護，可能面臨個人資產資料洩漏的風險。"
+        },
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "若開啟 AI 功能並填入付費 API 金鑰，頻繁使用問答功能可能產生額外的 API 呼叫費用。"
+        }
+      ],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "專案支援雲端一鍵部署且開放 API 介面，很適合讀者透過寫 Python bot 進行資料自動化同步。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【隱私｜主要用途】系統記錄真實財務資料，若部署於公開網路且未妥善設定安全防護，可能面臨個人資產資料洩漏的風險。\n- 【費用｜主要用途】若開啟 AI 功能並填入付費 API 金鑰，頻繁使用問答功能可能產生額外的 API 呼叫費用。\n\n# 任務：試用 GitHub 專案 we-promise/sure\n\n專案網址：https://github.com/we-promise/sure\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：依照官方開發環境指南啟動後，在瀏覽器打開 http://localhost:3000 並以預設測試帳號登入，即可看到範例財務儀表板。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\sure` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/we-promise/sure.git \"D:\\sandbox\\sure\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 5,
+      "slot": "rising",
+      "matched_interest": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "rising",
+        "hot_rank": null,
+        "matched_interest": null,
+        "composite": 81.6,
+        "age_days": 11,
+        "stars_per_day": 255,
+        "momentum": 1788,
+        "momentum_est": true
+      },
+      "category": "開發工具",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description_raw": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars_total": 2810,
+      "stars_this_week": null,
+      "stars_this_week_est": 1788,
+      "health": {
+        "score": 78,
+        "last_push_days": 0,
+        "commits_30d": 194,
+        "open_issues": 26,
+        "contributors": 23,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "專為 Google Antigravity 打造的提速與省錢外掛。",
+        "problem": "在用 AI 輔助寫程式時，AI 代理常因為重複搜尋或一次讀取大檔案而浪費時間與 Token 配額，導致回應變慢並加速消耗 API 額度。",
+        "features": [
+          "一次執行多個搜尋與程式碼大綱擷取，減少對話輪次",
+          "在對話開啟時注入專案快照，避免重複確認目錄結構",
+          "控制數據回傳大小，節省網路流量與 Token"
+        ],
+        "audience": "使用 Google Antigravity 工具進行程式開發的使用者。",
+        "getting_started": "開啟 Windows 的 PowerShell 終端機，執行官方提供的一行安裝指令即可完成安裝。",
+        "tech_stack": "TypeScript, Node.js",
+        "why_trending": "能顯著降低使用 AI 代理時的等待時間與 Token 消耗，且不影響原本的介面與安全檢查。"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "若有使用 Google Antigravity 可以安裝來提升速度，但若主要使用 Claude Code 則無須安裝。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "若未來嘗試使用 Google Antigravity 來開發 Python bot 或網頁小工具，可搭配此套件減少 AI 代理來回搜尋與讀檔的時間，提升整體開發效率。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能夠自主執行多步驟任務、搜尋資料與修改程式碼的 AI 助手。"
+        },
+        {
+          "term": "Token",
+          "explain": "AI 處理文字的基本單位，通常也是計算使用費用或配額的基準。"
+        },
+        {
+          "term": "API",
+          "explain": "讓不同軟體系統之間互相連線與傳遞資料的通訊介面。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "資安",
+          "scope": "不當使用",
+          "note": "若為了省事搭配跳過權限檢查的指令參數執行，可能會讓 AI 代理在未經人工確認下自動執行未受信任的指令。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "此專案主要針對 Google Antigravity 開發環境進行加速，與您目前使用 Claude Code 開發 Python bot 和網頁小工具的流程不符合。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": false,
+        "has_misuse_risk": true
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【資安｜不當使用】若為了省事搭配跳過權限檢查的指令參數執行，可能會讓 AI 代理在未經人工確認下自動執行未受信任的指令。\n\n# 任務：試用 GitHub 專案 INK-Q/agy-fast\n\n專案網址：https://github.com/INK-Q/agy-fast\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：在 PowerShell 執行安裝指令後，能在 Google Antigravity 的擴充套件選單中看到 agy-fast 成功顯示為已啟用。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\agy-fast` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/INK-Q/agy-fast.git \"D:\\sandbox\\agy-fast\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    }
+  ],
+  "quick_picks": [
+    {
+      "full_name": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description_raw": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "category": "效率工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "本地網頁小工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 5374,
+      "stars_this_week": 2065,
+      "stars_this_week_est": null,
+      "health_score": 90,
+      "flags": [],
+      "one_liner": "能在電腦自動追討發票、準備會議與取消訂閱的個人 AI 代理桌面軟體。",
+      "risk_flag": null,
+      "difficulty": 1,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "具備 Windows 安裝檔且符合對 AI 代理工具的興趣，操作簡便適合非工程師。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description_raw": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "category": "開發工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 123772,
+      "stars_this_week": 1684,
+      "stars_this_week_est": null,
+      "health_score": 85,
+      "flags": [],
+      "one_liner": "為程式碼 AI 代理設計的代理伺服器，能精簡回應以節省 Token 費用。",
+      "risk_flag": null,
+      "difficulty": 3,
+      "windows_ok": "unknown",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "讀者使用 Claude Code 開發，此工具可協助縮減 Token 消耗與費用。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "難度 3 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description_raw": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "category": "效率工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 63498,
+      "stars_this_week": 1391,
+      "stars_this_week_est": null,
+      "health_score": 90,
+      "flags": [],
+      "one_liner": "提供給 Claude Code 等 AI 代理使用的行銷技巧擴充套件包。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "主要針對數位行銷與文案優化，與讀者偏好的自動化 bot 和數據分析興趣不符。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description_raw": "🧠 兩小時從 0 訓出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 73262,
+      "stars_this_week": 4471,
+      "stars_this_week_est": null,
+      "health_score": 72,
+      "flags": [],
+      "one_liner": "讓個人能用低成本從零開始訓練 64M 超小型大語言模型的教學專案。",
+      "risk_flag": null,
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "需手動執行 PyTorch 模型訓練與環境配置，對非工程師門檻較高。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description_raw": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "category": "開發工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 330169,
+      "stars_this_week": null,
+      "stars_this_week_est": 5782,
+      "health_score": 67,
+      "flags": [
+        "近 30 天幾乎沒有更新"
+      ],
+      "one_liner": "強化 Claude Code 等 AI 代理的軟體開發流程與任務規劃框架。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "能配合讀者慣用的 Claude Code 提升開發 Python bot 與小工具的流程品質。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description_raw": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 75741,
+      "stars_this_week": null,
+      "stars_this_week_est": 3710,
+      "health_score": 73,
+      "flags": [
+        "沒有正式版本"
+      ],
+      "one_liner": "讓 AI 代理自動繪製 52 種精美 HTML 與 SVG 圖表的技能套件。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "結合 Claude Code 生成單一 HTML 檔案，非常適合製作本地網頁小工具。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description_raw": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "category": "開發工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 9359,
+      "stars_this_week": null,
+      "stars_this_week_est": 5005,
+      "health_score": 66,
+      "flags": [],
+      "one_liner": "幫助手機 App 避開雙平台審查退件的防護手冊與檢查技能。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "主要針對 iOS 與 Android 行動應用程式審查規避，與讀者的興趣與開發目標無關。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description_raw": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "language": "Python",
+      "category": "開發工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 2884,
+      "stars_this_week": null,
+      "stars_this_week_est": 1552,
+      "health_score": 83,
+      "flags": [],
+      "one_liner": "利用 AI 代理在多台模擬器上平行測試手機 App 介面與功能的工具。",
+      "risk_flag": null,
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "yes",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "專注於雙平台手機 App 的模擬器測試，不符合讀者的本地網頁及腳本開發情境。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "付費 API 為 yes",
+          "難度 4 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description_raw": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 13213,
+      "stars_this_week": null,
+      "stars_this_week_est": 707,
+      "health_score": 97,
+      "flags": [
+        "issue 堆積"
+      ],
+      "one_liner": "英特爾推出用於優化與加速深度學習模型推理的開發工具包。",
+      "risk_flag": null,
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "屬於底層 AI 模型加速與部署工具，極需專業程式能力且不符合輕量開發需求。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "a2ui-project/a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "description_raw": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "language": "TypeScript",
+      "category": "前端與網頁",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 19066,
+      "stars_this_week": 1015,
+      "stars_this_week_est": null,
+      "health_score": 89,
+      "flags": [],
+      "one_liner": "讓 AI 代理能透過動態元件直接向使用者傳送與渲染介面的框架。",
+      "risk_flag": null,
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "需結合前端框架進行複雜開發，超越照著步驟即用的簡易小工具範疇。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    }
+  ],
+  "week": "2026-W49"
+}
