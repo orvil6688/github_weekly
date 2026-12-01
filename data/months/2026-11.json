@@ -1,0 +1,867 @@
+{
+  "period": "2026-11",
+  "period_type": "monthly",
+  "generated_at": "2026-12-02T03:31:08+08:00",
+  "coverage": {
+    "from": "2026-11-02",
+    "to": "2026-12-02"
+  },
+  "source": "trending",
+  "candidate_count": 127,
+  "excluded_count": 2,
+  "projects": [
+    {
+      "rank": 1,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 1,
+        "matched_interest": null,
+        "composite": 100.0,
+        "age_days": 295,
+        "stars_per_day": 292,
+        "momentum": 51651,
+        "momentum_est": false
+      },
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description_raw": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars_total": 86047,
+      "stars_this_week": 51651,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 100,
+        "last_push_days": 0,
+        "commits_30d": 6836,
+        "open_issues": 3987,
+        "contributors": 482,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "讓你在電腦與手機上輕鬆操控 Claude Code 等寫程式 AI 代理的圖像工具。",
+        "problem": "在終端機視窗使用 Claude Code 等寫程式 AI 代理時，純文字介面不夠直覺，且離開電腦就無法監控進度。T3 Code 提供了統一的桌面與手機圖像介面，讓你出門在外也能用手機審核並批准 AI 寫好的程式碼。",
+        "features": [
+          "跨裝置遠端操控：支援桌面端以及 iOS、Android 手機 App，離開電腦也能用手機批准 AI 操作。",
+          "整合多種寫程式 AI 代理：在同一個介面中管理 Claude Code 或 Codex 等不同工具，隨時切換模型。",
+          "內建 Git 版本管理：每個對話串都能獨立檢視程式碼差異（diff），一鍵完成提交與 PR。"
+        ],
+        "audience": "已經在使用 Claude Code 等 AI 工具開發專案，希望有直覺的圖像介面或想用手機遠端監控 AI 開發進度的使用者。",
+        "getting_started": "前往官網下載 Windows 安裝檔並完成安裝。只要電腦原本就已經安裝並登入好 Claude Code，打開軟體即可自動偵測並開始使用。",
+        "tech_stack": "TypeScript, MDX, Astro",
+        "why_trending": "提供免費且開源的寫程式 AI 代理控制介面，解決了傳統終端機介面操作不便以及無法遠端用手機控制的痛點。"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "optional",
+        "needs_coding": "none",
+        "verdict": "適合平時有在使用 Claude Code 的 Windows 使用者安裝試用。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "利用 T3 Code 的圖像介面來管理 Claude Code，方便隨時檢視 AI 撰寫程式碼的變更，不需要一直在終端機中看純文字輸出。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "在讓 AI 開發 Python bot 腳本時，即使暫時離開電腦，也能透過手機 App 接頭並批准下一個執行的指令。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能夠自主接受指令、規劃步驟並自動操作電腦或撰寫程式碼的智慧軟體。"
+        },
+        {
+          "term": "Git",
+          "explain": "一種記錄程式碼修改歷史、方便隨時復原或比對變更的版本管理工具。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "資安",
+          "scope": "主要用途",
+          "note": "提供遠端連線與自動執行指令的功能，若未設定好網路防護或給予過高權限，可能存在電腦被未授權操控的資安疑慮。"
+        },
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "AI 代理背後會使用你的 API 或帳號，若放任 AI 進行大規模程式碼生成或連續迴圈，可能產生意外的付費 API 帳單。"
+        }
+      ],
+      "trial_prompt": "## ⚠ 注意事項\n- 【資安｜主要用途】提供遠端連線與自動執行指令的功能，若未設定好網路防護或給予過高權限，可能存在電腦被未授權操控的資安疑慮。\n- 【費用｜主要用途】AI 代理背後會使用你的 API 或帳號，若放任 AI 進行大規模程式碼生成或連續迴圈，可能產生意外的付費 API 帳單。\n\n# 任務：試用 GitHub 專案 pingdotgg/t3code\n\n專案網址：https://github.com/pingdotgg/t3code\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：順利安裝 Windows 版應用程式，開啟後能成功連線上電腦已登入的 Claude Code 並展開對話。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\t3code` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/pingdotgg/t3code.git \"D:\\sandbox\\t3code\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "因為你平時已經在 Windows 上透過 Claude Code 開發 Python bot 與網頁小工具，這款工具能為你提供更直覺的圖形介面與手機遠端審核功能。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "主要用途有資安風險"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "reused_from": "2026-W47",
+      "lite_model": false
+    },
+    {
+      "rank": 2,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 2,
+        "matched_interest": null,
+        "composite": 87.8,
+        "age_days": 2899,
+        "stars_per_day": 41,
+        "momentum": 24620,
+        "momentum_est": false
+      },
+      "category": "資安",
+      "category_model": null,
+      "full_name": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "description_raw": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "license": "MIT",
+      "stars_total": 120009,
+      "stars_this_week": 24620,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 78,
+        "last_push_days": 0,
+        "commits_30d": 0,
+        "open_issues": 455,
+        "contributors": 271,
+        "flags": [
+          "近 30 天幾乎沒有更新"
+        ]
+      },
+      "intro": {
+        "one_liner": "輸入使用者名稱，一次搜尋數百個社羣網站上的同名帳號。",
+        "problem": "想知道某個使用者名稱是否在各大平台被註冊，或想搜尋某人在不同社羣網站上的公開帳號時，手動逐一搜尋非常費時且效率低下。Sherlock 可以自動化批次比對 400 多個網站，快速找出關聯帳號。",
+        "features": [
+          "支援 400 個以上的社羣平台與網站",
+          "可將搜尋結果匯出為 TXT、CSV 或 Excel 檔案",
+          "支援一次同時查詢多個使用者名稱"
+        ],
+        "audience": "適合需要尋找跨平台帳號的調查人員、資安研究員或對網路公開情報感興趣的使用者。",
+        "getting_started": "先安裝 Python 環境，接著透過 Python 的套件管理工具安裝 Sherlock，安裝完成後即可在終端機輸入要查詢的使用者名稱並執行。",
+        "tech_stack": "Python",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "適合需要批次搜尋跨平台帳號的人試用，但需注意個資與隱私規範。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "可以用 Python 寫一個 Telegram 或 Discord Bot，當輸入特定使用者名稱時，自動呼叫 Sherlock 進行跨平台搜尋並回傳結果清單。"
+        },
+        {
+          "interest": "網頁爬蟲與資料擷取",
+          "idea": "整合 Sherlock 的查詢結果與自身的爬蟲腳本，自動匯出社羣帳號對照表並分析目標帳號在各平台的公開活躍度。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "終端機",
+          "explain": "電腦中純文字輸入指令來操作系統或軟體的視窗介面。"
+        },
+        {
+          "term": "套件管理工具",
+          "explain": "用來自動下載、安裝與更新程式套件的工具。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "隱私",
+          "scope": "不當使用",
+          "note": "若用來大量蒐集或肉搜他人個人資料，可能引發隱私與法律爭議。"
+        }
+      ],
+      "trial_prompt": "## ⚠ 注意事項\n- 【隱私｜不當使用】若用來大量蒐集或肉搜他人個人資料，可能引發隱私與法律爭議。\n\n# 任務：試用 GitHub 專案 sherlock-project/sherlock\n\n專案網址：https://github.com/sherlock-project/sherlock\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：在終端機執行 `sherlock user123`，搜尋完成後會顯示發現該帳號的網站清單，並生成一個包含結果的純文字檔。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\sherlock` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/sherlock-project/sherlock.git \"D:\\sandbox\\sherlock\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "讀者具備用 Claude Code 開發 Python bot 的背景，能輕鬆透過 Python 整合此工具來擴充自動化查詢功能。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": true
+      },
+      "reused_from": "2026-W47",
+      "lite_model": false
+    },
+    {
+      "rank": 3,
+      "slot": "domain",
+      "matched_interest": "AI agent 與 LLM 工具",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 9,
+        "matched_interest": "AI agent 與 LLM 工具",
+        "composite": 90.9,
+        "age_days": 224,
+        "stars_per_day": 272,
+        "momentum": 15916,
+        "momentum_est": false
+      },
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "full_name": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "description_raw": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars_total": 61027,
+      "stars_this_week": 15916,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 93,
+        "last_push_days": 0,
+        "commits_30d": 193,
+        "open_issues": 27,
+        "contributors": 148,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "把幾十家免費 AI 額度整合打包，變成一個統一的 API 介面。",
+        "problem": "各大 AI 實驗室都有提供免費額度，但手動串接上百種不同的 API、處理頻繁變動的免費限制與故障轉移非常麻煩。這個專案把這些免費資源全部整合在同一個入口，自動幫你挑選可用模型並在超額時無縫切換。",
+        "features": [
+          "整合超過 80 家免費 AI 提供者與上千種模型端點",
+          "提供與 OpenAI 完全相容的單一 API 網址與金鑰",
+          "內建智慧路由與自動故障轉移，避免頻率限制或伺服器掛掉",
+          "支援圖像、語音、影片生成與工具呼叫功能",
+          "內建網頁管理後台與用量追蹤"
+        ],
+        "audience": "經常用 Claude Code 開發、想要串接多種 AI 模型又不想一直花錢買 API 額度的使用者",
+        "getting_started": "到 Windows 微軟商店下載桌面應用程式，或是依照官方說明安裝，打開後在介面填入你各家 AI 的免費金鑰就能開始用。",
+        "tech_stack": "TypeScript, React, Node.js, SQLite",
+        "why_trending": "將眾多免費 AI 額度完美整合在同一個介面，並完美支援 Claude Code 等熱門 AI 代理工具，大幅降低開發與測試成本。"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "有 Windows 桌面版與一鍵安裝方式，對非工程師來說很值得安裝來整合免費 AI 資源。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "你可以把這個專案當作後端，把 Claude Code 或其他 AI 代理工具指向它，自動幫你調用不同免費廠商的模型來寫程式，省下高額的 API 費用。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "API",
+          "explain": "不同軟體之間用來溝通的橋樑，讓你的程式可以呼叫其他服務的功能。"
+        }
+      ],
+      "risk_notes": [],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "這非常適合這位讀者，因為讀者平時會透過 Claude Code 開發 Python bot 與本地網頁小工具，此專案能完美將各家免費 AI 額度打包整合，讓 Claude Code 直接改用這個免費的本地端點，大幅節省開發成本。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "# 任務：試用 GitHub 專案 tashfeenahmed/freellmapi\n\n專案網址：https://github.com/tashfeenahmed/freellmapi\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：透過 Windows 桌面版或一鍵指令將服務跑起來，打開網頁介面看到控制台與模型清單。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\freellmapi` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/tashfeenahmed/freellmapi.git \"D:\\sandbox\\freellmapi\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-flash-lite-latest",
+      "lite_model": true
+    },
+    {
+      "rank": 4,
+      "slot": "domain",
+      "matched_interest": "網頁爬蟲與資料擷取",
+      "interests": [
+        "網頁爬蟲與資料擷取",
+        "Python 自動化與 bot",
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 8,
+        "matched_interest": "網頁爬蟲與資料擷取",
+        "composite": 88.3,
+        "age_days": 778,
+        "stars_per_day": 138,
+        "momentum": 17009,
+        "momentum_est": false
+      },
+      "category": "資料與爬蟲",
+      "category_model": null,
+      "full_name": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "description_raw": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "language": "Python",
+      "license": "BSD-3-Clause",
+      "stars_total": 107461,
+      "stars_this_week": 17009,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 87,
+        "last_push_days": 0,
+        "commits_30d": 80,
+        "open_issues": 21,
+        "contributors": 56,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "快速且具備防封鎖功能的 Python 網頁爬蟲工具包。",
+        "problem": "在抓取網頁資料時，常遇到網站阻擋爬蟲、動態渲染頁面或防機器人驗證。這個工具整合了網頁請求、偽裝瀏覽器與資料解析功能，讓自動化抓取變得更簡單。",
+        "features": [
+          "支援隱形瀏覽器模式，自動應付 Cloudflare 等防機器人驗證機制",
+          "提供簡潔的資料擷取語法，可快速將網頁內容轉為 JSON 或 CSV 檔",
+          "支援 MCP 協定，能直接作為 AI 代理 的網頁抓取工具"
+        ],
+        "audience": "需要撰寫 Python 爬蟲、自動化收集網頁資料，或想讓 AI 代理 具備網頁瀏覽與抓取能力的人。",
+        "getting_started": "在電腦安裝 Python 後，開啟命令提示字元並輸入套件安裝指令，接著透過 Python 腳本指定網址即可開始擷取資料。",
+        "tech_stack": "Python, Playwright, MCP",
+        "why_trending": "結合了現代防封鎖瀏覽器技術與 MCP 協定，搭上了 AI 代理 自動化熱潮。"
+      },
+      "practicality": {
+        "difficulty": 3,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "no",
+        "needs_coding": "light",
+        "verdict": "搭配 Claude Code 協助撰寫 Python 程式碼，能輕鬆解決抓取複雜網頁資料的問題。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "網頁爬蟲與資料擷取",
+          "idea": "配合 Claude Code 生成 Python 腳本，自動抓取常設有驗證機制的動態網頁資料，並自動導出成 CSV 檔案儲存。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "整合進你的 Python bot 中，讓機器人具備自動穿透網站防護機制、定時抓取特定網站最新資訊的能力。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能夠自主執行任務、呼叫工具並解決問題的 AI 系統。"
+        },
+        {
+          "term": "MCP",
+          "explain": "一種讓 AI 系統連線並呼叫外部工具或資料庫的標準溝通協定。"
+        },
+        {
+          "term": "Cloudflare",
+          "explain": "常見的網站防護服務，常會在進入網站前跳出驗證畫面來阻擋自動化程式。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "法律",
+          "scope": "不當使用",
+          "note": "抓取未經授權的網頁內容或頻繁請求導致目標網站過載，可能違反網站服務條款或相關法規。"
+        },
+        {
+          "type": "隱私",
+          "scope": "不當使用",
+          "note": "若用於批量收集未公開的個人資料，可能涉及隱私洩漏與個資法疑慮。"
+        }
+      ],
+      "trial_prompt": "## ⚠ 注意事項\n- 【法律｜不當使用】抓取未經授權的網頁內容或頻繁請求導致目標網站過載，可能違反網站服務條款或相關法規。\n- 【隱私｜不當使用】若用於批量收集未公開的個人資料，可能涉及隱私洩漏與個資法疑慮。\n\n# 任務：試用 GitHub 專案 D4Vinci/Scrapling\n\n專案網址：https://github.com/D4Vinci/Scrapling\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：執行官方最小範例程式碼抓取 Quotes 測試網站，命令列應順利輸出抓取到的名言佳句文字陣列。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\Scrapling` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/D4Vinci/Scrapling.git \"D:\\sandbox\\Scrapling\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "讀者會透過 Claude Code 開發 Python bot 與本地工具，此專案能大幅簡化動態網頁抓取與防封鎖處理的程式複雜度。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 3 但寫程式需求為 light"
+        ],
+        "badge": false,
+        "has_misuse_risk": true
+      },
+      "reused_from": "2026-W46",
+      "lite_model": false
+    },
+    {
+      "rank": 5,
+      "slot": "rising",
+      "matched_interest": null,
+      "interests": [],
+      "selection": {
+        "slot": "rising",
+        "hot_rank": null,
+        "matched_interest": null,
+        "composite": 75.9,
+        "age_days": 16,
+        "stars_per_day": 405,
+        "momentum": 12163,
+        "momentum_est": true
+      },
+      "category": "其他",
+      "category_model": null,
+      "full_name": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "description_raw": "ung220z-tool 是一個針對 UNG220Z，另含中興/烽火/華為/九聯多廠商適配、韌體指紋識別與分家族排障建議的一鍵憑據提取工具，僅限在你自己的裝置上用於找回忘記的管理密碼、遷移寬頻配置或安全自查。",
+      "language": "Python",
+      "license": "MIT",
+      "stars_total": 6487,
+      "stars_this_week": null,
+      "stars_this_week_est": 12163,
+      "health": {
+        "score": 68,
+        "last_push_days": 2,
+        "commits_30d": 35,
+        "open_issues": 30,
+        "contributors": 5,
+        "flags": [
+          "沒有正式版本"
+        ]
+      },
+      "intro": {
+        "one_liner": "光貓管理密碼與寬頻配置一鍵找回工具箱",
+        "problem": "家用光貓的預設管理密碼常常定期失效，普通用戶很難拿到管理員權限。這款工具能自動識別多廠牌光貓的固件家族，快速打開底層通道並讀出帳號密碼與設定。",
+        "features": [
+          "一鍵自動識別光貓廠牌與固件家族",
+          "支援中興、烽火、華為等多廠牌光貓適配",
+          "自動解密設備配置檔案並列出所有管理密碼與 Wi-Fi 金鑰"
+        ],
+        "audience": "需要找回自家光貓管理密碼、遷移寬頻設定或進行安全自查的使用者",
+        "getting_started": "確認電腦與光貓連線後，在 Windows 雙擊專案中的批次檔或直接執行主程式，依照畫面提示輸入光貓 IP 與帳號即可。",
+        "tech_stack": "Python",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "操作上有提供 Windows 執行方式，但涉及光貓底層設定，非工程師若不熟悉網路裝置容易操作失敗，且具備一定風險。"
+      },
+      "ideas_for_me": [],
+      "glossary": [
+        {
+          "term": "光貓",
+          "explain": "即數據機（ONT），將光纖訊號轉換成網路訊號的終端裝置。"
+        },
+        {
+          "term": "固件",
+          "explain": "燒錄在硬體裝置內部的底層控制程式。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "法律",
+          "scope": "主要用途",
+          "note": "若對非自己擁有的網路裝置或他人設備使用，屬於違法行為。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "這是一套針對網路硬體底層維護的工具，超出讀者平常開發網頁小工具與 Bot 的範圍，且若操作不當可能導致家用網路癱瘓。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "主要用途有法律風險"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【法律｜主要用途】若對非自己擁有的網路裝置或他人設備使用，屬於違法行為。\n\n# 任務：試用 GitHub 專案 Hut-hzf/ung220z-tool\n\n專案網址：https://github.com/Hut-hzf/ung220z-tool\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：執行主程式後輸入光貓 IP 與密碼，成功在畫面上看到列出裝置的各項管理憑據。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\ung220z-tool` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/Hut-hzf/ung220z-tool.git \"D:\\sandbox\\ung220z-tool\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-flash-lite-latest",
+      "lite_model": true
+    }
+  ],
+  "quick_picks": [
+    {
+      "full_name": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description_raw": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "本地網頁小工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 29707,
+      "stars_this_week": 20304,
+      "stars_this_week_est": null,
+      "health_score": 96,
+      "flags": [
+        "成長異常"
+      ],
+      "one_liner": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "成長異常",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description_raw": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 44309,
+      "stars_this_week": 17361,
+      "stars_this_week_est": null,
+      "health_score": 89,
+      "flags": [
+        "成長異常",
+        "issue 堆積"
+      ],
+      "one_liner": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent:",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "成長異常",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description_raw": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "language": "TypeScript",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 121143,
+      "stars_this_week": 14470,
+      "stars_this_week_est": null,
+      "health_score": 92,
+      "flags": [],
+      "one_liner": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "description_raw": "利用 AI 大模型和自動化工作流，根據主題或關鍵詞一鍵生成高畫質短影片。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "language": "Python",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [
+        "Python 自動化與 bot",
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 147074,
+      "stars_this_week": 10652,
+      "stars_this_week_est": null,
+      "health_score": 94,
+      "flags": [],
+      "one_liner": "利用 AI 大模型和自動化工作流，根據主題或關鍵詞一鍵生成高畫質短影片。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description_raw": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "category": "前端與網頁",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 156888,
+      "stars_this_week": 13516,
+      "stars_this_week_est": null,
+      "health_score": 81,
+      "flags": [],
+      "one_liner": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description_raw": "The open-source CapCut & Edits alternative.",
+      "language": "Rust",
+      "category": "開發工具",
+      "category_model": null,
+      "interests": [
+        "本地網頁小工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 23883,
+      "stars_this_week": 10686,
+      "stars_this_week_est": null,
+      "health_score": 85,
+      "flags": [],
+      "one_liner": "The open-source CapCut & Edits alternative.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "Eglantine-Community/Eglantine",
+      "url": "https://github.com/Eglantine-Community/Eglantine",
+      "description_raw": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
+      "language": "C++",
+      "category": "遊戲與圖形",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 6335,
+      "stars_this_week": null,
+      "stars_this_week_est": 5759,
+      "health_score": 91,
+      "flags": [],
+      "one_liner": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "storytold/gridcraft",
+      "url": "https://github.com/storytold/gridcraft",
+      "description_raw": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "language": "Rust",
+      "category": "其他",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 7942,
+      "stars_this_week": null,
+      "stars_this_week_est": 4332,
+      "health_score": 97,
+      "flags": [
+        "issue 堆積"
+      ],
+      "one_liner": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "description_raw": "🎥      Make videos programmatically with React",
+      "language": "TypeScript",
+      "category": "前端與網頁",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 77033,
+      "stars_this_week": 7645,
+      "stars_this_week_est": null,
+      "health_score": 82,
+      "flags": [],
+      "one_liner": "🎥      Make videos programmatically with React",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "simbasjungles/free-my-tv",
+      "url": "https://github.com/simbasjungles/free-my-tv",
+      "description_raw": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
+      "language": "Java",
+      "category": "效率工具",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 6860,
+      "stars_this_week": null,
+      "stars_this_week_est": 4900,
+      "health_score": 87,
+      "flags": [],
+      "one_liner": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    }
+  ]
+}
