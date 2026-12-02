@@ -108,8 +108,8 @@
         "gate_fail_reasons": [
           "主要用途有資安風險"
         ],
-        "badge": false,
-        "has_misuse_risk": false
+        "has_misuse_risk": false,
+        "badge": false
       },
       "reused_from": "2026-W47",
       "lite_model": false
@@ -205,8 +205,8 @@
         "llm_reason": "讀者具備用 Claude Code 開發 Python bot 的背景，能輕鬆透過 Python 整合此工具來擴充自動化查詢功能。",
         "gate_passed": true,
         "gate_fail_reasons": [],
-        "badge": true,
-        "has_misuse_risk": true
+        "has_misuse_risk": true,
+        "badge": true
       },
       "reused_from": "2026-W47",
       "lite_model": false
@@ -287,8 +287,8 @@
         "llm_reason": "這非常適合這位讀者，因為讀者平時會透過 Claude Code 開發 Python bot 與本地網頁小工具，此專案能完美將各家免費 AI 額度打包整合，讓 Claude Code 直接改用這個免費的本地端點，大幅節省開發成本。",
         "gate_passed": true,
         "gate_fail_reasons": [],
-        "badge": true,
-        "has_misuse_risk": false
+        "has_misuse_risk": false,
+        "badge": true
       },
       "trial_prompt": "# 任務：試用 GitHub 專案 tashfeenahmed/freellmapi\n\n專案網址：https://github.com/tashfeenahmed/freellmapi\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：透過 Windows 桌面版或一鍵指令將服務跑起來，打開網頁介面看到控制台與模型清單。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\freellmapi` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/tashfeenahmed/freellmapi.git \"D:\\sandbox\\freellmapi\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
       "intro_status": "ai",
@@ -399,8 +399,8 @@
         "gate_fail_reasons": [
           "難度 3 但寫程式需求為 light"
         ],
-        "badge": false,
-        "has_misuse_risk": true
+        "has_misuse_risk": true,
+        "badge": false
       },
       "reused_from": "2026-W46",
       "lite_model": false
@@ -486,8 +486,8 @@
         "gate_fail_reasons": [
           "主要用途有法律風險"
         ],
-        "badge": false,
-        "has_misuse_risk": false
+        "has_misuse_risk": false,
+        "badge": false
       },
       "trial_prompt": "## ⚠ 注意事項\n- 【法律｜主要用途】若對非自己擁有的網路裝置或他人設備使用，屬於違法行為。\n\n# 任務：試用 GitHub 專案 Hut-hzf/ung220z-tool\n\n專案網址：https://github.com/Hut-hzf/ung220z-tool\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：執行主程式後輸入光貓 IP 與密碼，成功在畫面上看到列出裝置的各項管理憑據。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\ung220z-tool` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/Hut-hzf/ung220z-tool.git \"D:\\sandbox\\ung220z-tool\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
       "intro_status": "ai",
@@ -515,27 +515,24 @@
       "flags": [
         "成長異常"
       ],
-      "one_liner": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "one_liner": "可在聊天介面中管理多個 AI 代理的開源聊天應用程式",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "yes",
       "recommend": {
-        "llm_says": false,
-        "llm_reason": "",
+        "llm_says": true,
+        "llm_reason": "這款工具符合你對 AI 代理與 LLM 工具的興趣，且提供 Windows 下載安裝。",
         "gate_passed": false,
         "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "成長異常",
-          "介紹不是 AI 產生"
+          "付費 API 為 yes",
+          "成長異常"
         ],
         "maybe_fit": false
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "yetone/magpie",
@@ -555,27 +552,25 @@
         "成長異常",
         "issue 堆積"
       ],
-      "one_liner": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent:",
+      "one_liner": "整合多個付費 AI 方案的資源池，供各種 AI 代理共同調用",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 3,
+      "windows_ok": "yes",
+      "needs_paid_api": "yes",
       "recommend": {
-        "llm_says": false,
-        "llm_reason": "",
+        "llm_says": true,
+        "llm_reason": "它可以串接你的 Claude Code，並將多個訂閱方案集中管理，符合你的 AI 代理開發需求。",
         "gate_passed": false,
         "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "成長異常",
-          "介紹不是 AI 產生"
+          "付費 API 為 yes",
+          "難度 3 > 2",
+          "成長異常"
         ],
         "maybe_fit": false
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "thedotmack/claude-mem",
@@ -592,26 +587,21 @@
       "stars_this_week_est": null,
       "health_score": 92,
       "flags": [],
-      "one_liner": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
+      "one_liner": "為多種 AI 代理跨工作階段保留並壓縮記憶脈絡的工具",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
       "recommend": {
-        "llm_says": false,
-        "llm_reason": "",
-        "gate_passed": false,
-        "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
-        ],
-        "maybe_fit": false
+        "llm_says": true,
+        "llm_reason": "它直接支援你常用的 Claude Code，能幫忙記住跨工作階段的脈絡。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "harry0703/MoneyPrinterTurbo",
@@ -629,26 +619,21 @@
       "stars_this_week_est": null,
       "health_score": 94,
       "flags": [],
-      "one_liner": "利用 AI 大模型和自動化工作流，根據主題或關鍵詞一鍵生成高畫質短影片。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "one_liner": "根據關鍵字自動生成腳本、字幕與背景音樂的短影片產生器",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
       "recommend": {
-        "llm_says": false,
-        "llm_reason": "",
-        "gate_passed": false,
-        "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
-        ],
-        "maybe_fit": false
+        "llm_says": true,
+        "llm_reason": "它具備 Windows 的 WebUI 介面且主打 Python 自動化與 AI 整合，適合你的自動化興趣。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -665,26 +650,25 @@
       "stars_this_week_est": null,
       "health_score": 81,
       "flags": [],
-      "one_liner": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "one_liner": "官方描述不足：提供跨平台專業 UI/UX 設計智慧的 AI 技能",
       "risk_flag": null,
-      "difficulty": null,
+      "difficulty": 3,
       "windows_ok": "unknown",
       "needs_paid_api": "unknown",
       "recommend": {
         "llm_says": false,
-        "llm_reason": "",
+        "llm_reason": "這是一個偏向開發者技能包的專案，對非工程師來說較難直接作為下載即用的工具安裝。",
         "gate_passed": false,
         "gate_fail_reasons": [
           "Windows 支援為 unknown",
           "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
+          "難度 3 > 2"
         ],
         "maybe_fit": false
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "jub0t/Concat",
@@ -702,26 +686,21 @@
       "stars_this_week_est": null,
       "health_score": 85,
       "flags": [],
-      "one_liner": "The open-source CapCut & Edits alternative.",
+      "one_liner": "免費且開源的跨平台影片編輯器",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 1,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
       "recommend": {
         "llm_says": false,
-        "llm_reason": "",
-        "gate_passed": false,
-        "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
-        ],
+        "llm_reason": "它與你的 Python、網頁或自動化興趣清單沒有直接關聯。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
         "maybe_fit": false
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "Eglantine-Community/Eglantine",
@@ -736,26 +715,24 @@
       "stars_this_week_est": 5759,
       "health_score": 91,
       "flags": [],
-      "one_liner": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-      "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "one_liner": "可在 Windows 等平台上執行的實驗性質遊戲模擬器",
+      "risk_flag": "反向工程",
+      "difficulty": 3,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
       "recommend": {
         "llm_says": false,
-        "llm_reason": "",
+        "llm_reason": "這是一個遊戲模擬器，與你偏好的 Python bot、網頁工具或 AI 代理興趣不符。",
         "gate_passed": false,
         "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
+          "難度 3 > 2",
+          "有風險標籤「反向工程」"
         ],
         "maybe_fit": false
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "storytold/gridcraft",
@@ -772,26 +749,21 @@
       "flags": [
         "issue 堆積"
       ],
-      "one_liner": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "one_liner": "以 Rust 打造、支援 AI 代理操作的高效能現代試算表應用程式",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
       "recommend": {
-        "llm_says": false,
-        "llm_reason": "",
-        "gate_passed": false,
-        "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
-        ],
-        "maybe_fit": false
+        "llm_says": true,
+        "llm_reason": "它支援 Windows 並可讓 AI 代理透過 MCP 操控，符合你對本地工具與 AI 代理的興趣。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "remotion-dev/remotion",
@@ -806,26 +778,23 @@
       "stars_this_week_est": null,
       "health_score": 82,
       "flags": [],
-      "one_liner": "🎥      Make videos programmatically with React",
+      "one_liner": "透過網頁前端技術以程式碼編寫與自動化製作影片的工具",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
       "recommend": {
         "llm_says": false,
-        "llm_reason": "",
+        "llm_reason": "這需要編寫前端程式碼來產生影片，對非工程師且偏好下載即用軟體的你來說門檻較高。",
         "gate_passed": false,
         "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
+          "難度 4 > 2"
         ],
         "maybe_fit": false
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     },
     {
       "full_name": "simbasjungles/free-my-tv",
@@ -842,26 +811,24 @@
       "stars_this_week_est": 4900,
       "health_score": 87,
       "flags": [],
-      "one_liner": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
+      "one_liner": "專為智慧電視打造、無廣告且快速的主畫面首頁工具",
       "risk_flag": null,
-      "difficulty": null,
-      "windows_ok": "unknown",
-      "needs_paid_api": "unknown",
+      "difficulty": 2,
+      "windows_ok": "no",
+      "needs_paid_api": "optional",
       "recommend": {
         "llm_says": false,
-        "llm_reason": "",
+        "llm_reason": "這款工具主要是給智慧電視（Google TV、LG、Samsung）使用，不符合你在 Windows 電腦開發工具的需求。",
         "gate_passed": false,
         "gate_fail_reasons": [
-          "Windows 支援為 unknown",
-          "付費 API 為 unknown",
-          "難度未知",
-          "介紹不是 AI 產生"
+          "Windows 支援為 no"
         ],
         "maybe_fit": false
       },
-      "model": null,
-      "one_liner_status": "fallback",
-      "lite_model": false
+      "model": "gemini-flash-lite-latest",
+      "one_liner_status": "ai",
+      "lite_model": true
     }
-  ]
+  ],
+  "filled_at": "2026-12-02T14:13:25+08:00"
 }
