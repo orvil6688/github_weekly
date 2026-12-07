@@ -449,6 +449,81 @@
       "week": "2026-W49",
       "full_name": "a2ui-project/a2ui",
       "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "obra/superpowers",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "cathrynlavery/diagram-design",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "unslothai/unsloth",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "WhiteTowerAI/ohmygame",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "Nwflower/Reims-Go",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "Niko1221/Strata",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "jesdga95/basalt",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "thesysdev/openui",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "Alishahryar1/free-claude-code",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "rustdesk/rustdesk",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "google-labs-code/stitch-skills",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "kunkundi/crossdesk",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "andrewyng/openworker",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "tailscale/tailcat",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W50",
+      "full_name": "bitcoin/bitcoin",
+      "tier": "quick"
     }
   ]
 }
