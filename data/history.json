@@ -524,6 +524,81 @@
       "week": "2026-W50",
       "full_name": "bitcoin/bitcoin",
       "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "Ray-lea/Argus",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "Niko1221/Strata",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "hindsightai/hindsight",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "xikhar/pixelcore",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "langbot-app/LangBot",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "tt-a1i/archify",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "magnitudedev/magnitude",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "BitterSecurity/Decepticon",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "zed-industries/gpui",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "ArnasDon/wacrm",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "flectar/mail",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "Genymobile/scrcpy",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "ayghri/i-have-adhd",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W51",
+      "full_name": "xtool-org/xtool",
+      "tier": "quick"
     }
   ]
 }

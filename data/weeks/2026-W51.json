@@ -1,0 +1,799 @@
+{
+  "period": "2026-W51",
+  "period_type": "weekly",
+  "generated_at": "2026-12-14T22:12:28+08:00",
+  "coverage": {
+    "from": "2026-12-07",
+    "to": "2026-12-14"
+  },
+  "source": "trending",
+  "candidate_count": 120,
+  "excluded_count": 10,
+  "projects": [
+    {
+      "rank": 1,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 1,
+        "matched_interest": null,
+        "composite": 86.5,
+        "age_days": 63,
+        "stars_per_day": 307,
+        "momentum": 11030,
+        "momentum_est": false
+      },
+      "category": "其他",
+      "category_model": null,
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description_raw": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "stars_total": 19334,
+      "stars_this_week": 11030,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 73,
+        "last_push_days": 0,
+        "commits_30d": 952,
+        "open_issues": 189,
+        "contributors": 27,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "problem": "![最新版本](https://github.com/Ray-lea/Argus/releases)\n![下載量](https://github.com/Ray-lea/Argus/releases)\n![平臺-0078D4)](#-系統要求)\n![許可證](LICENSE)",
+        "features": [
+          "資料不足"
+        ],
+        "audience": "資料不足",
+        "getting_started": "請參考官方 README：https://github.com/Ray-lea/Argus#readme",
+        "tech_stack": "Rust",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": null,
+        "windows_ok": "unknown",
+        "needs_gpu": "unknown",
+        "needs_paid_api": "unknown",
+        "needs_coding": "unknown",
+        "verdict": "AI 介紹產生失敗，以下為官方原文描述，請自行判斷"
+      },
+      "ideas_for_me": [],
+      "glossary": [],
+      "risk_notes": [],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "寫程式需求為 unknown",
+          "介紹不是 AI 產生"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "# 任務：試用 GitHub 專案 Ray-lea/Argus\n\n專案網址：https://github.com/Ray-lea/Argus\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：資料不足\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\Argus` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/Ray-lea/Argus.git \"D:\\sandbox\\Argus\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "fallback",
+      "model": null,
+      "lite_model": false
+    },
+    {
+      "rank": 2,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 2,
+        "matched_interest": null,
+        "composite": 97.5,
+        "age_days": 80,
+        "stars_per_day": 790,
+        "momentum": 9653,
+        "momentum_est": false
+      },
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description_raw": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "license": "MIT",
+      "stars_total": 63172,
+      "stars_this_week": 9653,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 96,
+        "last_push_days": 0,
+        "commits_30d": 4437,
+        "open_issues": 2659,
+        "contributors": 391,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "在個人電腦上一鍵安裝並本機執行大型語言模型的工具",
+        "problem": "許多開源大型語言模型需要昂貴的高階設備或複雜的技術設定，一般使用者很難在自己的電腦上輕鬆跑起來。Strata 透過優化推論引擎，降低了硬體門檻，讓消費級顯卡甚至一般規格電腦也能本機運作大模型。",
+        "features": [
+          "提供 Windows、Mac 與 Linux 桌面安裝檔，下載安裝即可使用",
+          "支援對話、寫程式與圖片處理，並附帶即時程式碼預覽畫面",
+          "相容 OpenAI 與 Anthropic API 格式，可直接串接 Claude Code 等外部開發工具"
+        ],
+        "audience": "想在自己電腦上私密、免費執行大模型，或想將本機模型串接到 Claude Code 開發流程的使用者",
+        "getting_started": "前往 GitHub 的 Releases 頁面下載 Windows 專用的安裝檔（.exe），安裝並啟動後，依介面提示挑選想要的大模型，系統會自動下載並完成配置，即可在聊天視窗中開始對話",
+        "tech_stack": "C++, Python, CUDA",
+        "why_trending": "近期大型開源模型（如 Qwen 系列）表現亮眼，Strata 提供極低門檻的一鍵安裝桌面版，大幅簡化在消費級硬體上部署大型模型的難度，因此受到社羣關注"
+      },
+      "practicality": {
+        "difficulty": 1,
+        "windows_ok": "yes",
+        "needs_gpu": "optional",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "非常適合非工程師，有現成的 Windows 點擊安裝檔，完全不需要敲指令或寫程式。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "利用 Strata 在本機啟動 Qwen 等模型，並透過它相容 Anthropic 的 API 接口，直接將 Claude Code 串接到本機模型運作。這樣可以免除雲端 API 呼叫費用，隨意進行提示詞測試與小型腳本輔助編寫。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "在開發本地 Python 機器人時，直接呼叫本機由 Strata 託管的模型 API 來進行文字摘要或訊息分類。所有資料都在本地端處理，既能保護隱私，也不需要額外綁定信用卡付費 API。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "推論引擎",
+          "explain": "專門負責載入 AI 模型並根據你的輸入計算出回答的底層運算核心程式。"
+        },
+        {
+          "term": "API",
+          "explain": "應用程式之間的溝通橋樑，讓其他工具（如寫程式助手或 Python 腳本）能直接向 AI 送出請求並取得回答。"
+        }
+      ],
+      "risk_notes": [],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "它提供一鍵安裝的 Windows 桌面應用，完全符合下載即用的偏好，且能與你正在使用的 Claude Code 串接，作為免費且保護隱私的本機 AI 運算來源。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "# 任務：試用 GitHub 專案 Niko1221/Strata\n\n專案網址：https://github.com/Niko1221/Strata\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：下載並安裝 Windows 桌面版應用，成功挑選並下載模型後，在對話視窗中輸入文字並看到模型回覆。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\Strata` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/Niko1221/Strata.git \"D:\\sandbox\\Strata\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.8-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 3,
+      "slot": "domain",
+      "matched_interest": "AI agent 與 LLM 工具",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 5,
+        "matched_interest": "AI agent 與 LLM 工具",
+        "composite": 96.2,
+        "age_days": 410,
+        "stars_per_day": 178,
+        "momentum": 7709,
+        "momentum_est": false
+      },
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description_raw": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "license": "MIT",
+      "stars_total": 72957,
+      "stars_this_week": 7709,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 96,
+        "last_push_days": 0,
+        "commits_30d": 430,
+        "open_issues": 229,
+        "contributors": 289,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "Hindsight: Agent Memory That Learns",
+        "problem": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud",
+        "features": [
+          "資料不足"
+        ],
+        "audience": "資料不足",
+        "getting_started": "請參考官方 README：https://github.com/hindsightai/hindsight#readme",
+        "tech_stack": "Python",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": null,
+        "windows_ok": "unknown",
+        "needs_gpu": "unknown",
+        "needs_paid_api": "unknown",
+        "needs_coding": "unknown",
+        "verdict": "AI 介紹產生失敗，以下為官方原文描述，請自行判斷"
+      },
+      "ideas_for_me": [],
+      "glossary": [],
+      "risk_notes": [],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "寫程式需求為 unknown",
+          "介紹不是 AI 產生"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "# 任務：試用 GitHub 專案 hindsightai/hindsight\n\n專案網址：https://github.com/hindsightai/hindsight\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：資料不足\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\hindsight` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/hindsightai/hindsight.git \"D:\\sandbox\\hindsight\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "fallback",
+      "model": null,
+      "lite_model": false
+    },
+    {
+      "rank": 4,
+      "slot": "domain",
+      "matched_interest": "本地網頁小工具",
+      "interests": [
+        "本地網頁小工具",
+        "HTML/JS 小遊戲"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 4,
+        "matched_interest": "本地網頁小工具",
+        "composite": 87.6,
+        "age_days": 64,
+        "stars_per_day": 223,
+        "momentum": 8532,
+        "momentum_est": false
+      },
+      "category": "資安",
+      "category_model": null,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description_raw": "跨平臺成人內容聚合客戶端：圖集、影片、音聲、小說與遊戲資源，支援聚合搜尋、排行榜、閱讀播放、訂閱追更、離線下載與隱私保護 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "stars_total": 14292,
+      "stars_this_week": 8532,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 78,
+        "last_push_days": 0,
+        "commits_30d": 170,
+        "open_issues": 13,
+        "contributors": 10,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "跨平台的成人內容聚合客戶端與資源管理工具。",
+        "problem": "平常找本子、裏番、JAV、寫真等成人內容時，常常需要在多個不同的第三方網站之間切換搜尋，十分繁瑣。這個專案提供一個集中檢索、閱讀、觀看、收藏與下載的整合介面。",
+        "features": [
+          "跨站搜尋與榜單瀏覽：支援多站檢索、貼上連結或番號直達作品，並可使用圖片反搜",
+          "多元內容閱讀與播放：支援漫畫翻頁、影片倍速續播、小說朗讀與在線網頁遊戲",
+          "訂閱追更與離線下載：分組管理收藏、追蹤更新，並支援將資源離線下載或導出檔案"
+        ],
+        "audience": "成年人、想整合管理多個成人資源網站的跨平台使用者",
+        "getting_started": "到 GitHub 發布頁面下載對應你裝置的安裝程式，開啟後即可在介面中選擇分類、搜尋或設定第三方站點與網路連接。",
+        "tech_stack": "TypeScript, JavaScript, Rust",
+        "why_trending": "剛推出不久便在社羣引發熱議，短短期間累積超過萬顆星，主要是因為它解決了使用者在多個第三方網站找資源的痛點。"
+      },
+      "practicality": {
+        "difficulty": 1,
+        "windows_ok": "yes",
+        "needs_gpu": "unknown",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "有 Windows 安裝程式可下載使用，但由於內容涉及成人及第三方網站版權，請自行評估使用風險。"
+      },
+      "ideas_for_me": [],
+      "glossary": [
+        {
+          "term": "番號",
+          "explain": "日本成人影片（JAV）的專屬識別代號。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "版權",
+          "scope": "主要用途",
+          "note": "內容大多來自第三方成人網站，可能涉及未授權的影視與圖集內容。"
+        },
+        {
+          "type": "法律",
+          "scope": "主要用途",
+          "note": "屬於 18+ 成人內容聚合工具，使用時須符合當地法律規範。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "這是一個成人內容聚合軟體，與讀者平常開發 Python bot、userscript 或本地網頁小工具的技術背景與興趣完全無關。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "主要用途有版權風險",
+          "主要用途有法律風險"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【版權｜主要用途】內容大多來自第三方成人網站，可能涉及未授權的影視與圖集內容。\n- 【法律｜主要用途】屬於 18+ 成人內容聚合工具，使用時須符合當地法律規範。\n\n# 任務：試用 GitHub 專案 twobirdsfly/Hentai-Park\n\n專案網址：https://github.com/twobirdsfly/Hentai-Park\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：下載對應平台的安裝包並開啟應用程式，在「發現」頁面成功搜尋或瀏覽支援站點的內容。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\Hentai-Park` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/twobirdsfly/Hentai-Park.git \"D:\\sandbox\\Hentai-Park\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-flash-lite-latest",
+      "lite_model": true
+    },
+    {
+      "rank": 5,
+      "slot": "rising",
+      "matched_interest": null,
+      "interests": [
+        "HTML/JS 小遊戲",
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "rising",
+        "hot_rank": null,
+        "matched_interest": null,
+        "composite": 65.9,
+        "age_days": 10,
+        "stars_per_day": 292,
+        "momentum": 2042,
+        "momentum_est": true
+      },
+      "category": "遊戲與圖形",
+      "category_model": null,
+      "full_name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description_raw": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars_total": 2918,
+      "stars_this_week": null,
+      "stars_this_week_est": 2042,
+      "health": {
+        "score": 51,
+        "last_push_days": 8,
+        "commits_30d": 2,
+        "open_issues": 5,
+        "contributors": 1,
+        "flags": [
+          "近 30 天幾乎沒有更新",
+          "只有一位作者"
+        ]
+      },
+      "intro": {
+        "one_liner": "幫 Claude Code 擴充製作精美像素藝術遊戲與動畫的專門技能。",
+        "problem": "非工程師或創作者想透過 AI 代理製作精細的像素藝術動畫、遊戲畫面或靜態海報時，往往缺乏精確的畫面架構與燈光處理。這個專案提供一整套技能與不需要額外安裝套件的 3D 繪圖引擎，讓 AI 能夠精準產出符合專業像素藝術規範的網頁、小遊戲或動態短片。",
+        "features": [
+          "整合至 Claude Code，讓 AI 學會規劃與製作像素藝術",
+          "內建不需要額外安裝其他套件的網頁繪圖引擎，自動處理複雜燈光與陰影",
+          "支援製作靜態圖、循環動畫、網頁小遊戲、角色模型表與介面畫面"
+        ],
+        "audience": "使用 Windows、會操作 Claude Code 且想製作像素風格遊戲或動畫的創作者",
+        "getting_started": "在電腦上下載並透過 Claude Code 輸入安裝指令把技能加入專案中，接著直接用白話文跟 AI 代理說你想做的像素畫面或遊戲即可。",
+        "tech_stack": "JavaScript, HTML, WebGL2, Node.js",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": 4,
+        "windows_ok": "yes",
+        "needs_gpu": "optional",
+        "needs_paid_api": "unknown",
+        "needs_coding": "light",
+        "verdict": "需要具備 Claude Code 的基本使用經驗，對非工程師來說門檻偏高，需衡量自身操作指令列的熟悉度。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "你可以直接用文字對話指揮 Claude Code 幫你製作像素風的遊戲畫面、網頁小工具背景或角色動畫短片。"
+        },
+        {
+          "interest": "HTML/JS 小遊戲",
+          "idea": "利用內建的引擎與 AI 代理的協助，快速規劃並產出帶有精緻燈光效果的像素風格網頁小遊戲畫面與場景。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "Node.js",
+          "explain": "讓電腦能夠執行 JavaScript 程式碼的執行環境。"
+        },
+        {
+          "term": "WebGL2",
+          "explain": "網頁瀏覽器用來顯示 3D 與高階圖形加速的技術標準。"
+        }
+      ],
+      "risk_notes": [],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "雖然能透過 Claude Code 製作像素藝術，但安裝與執行腳本需要一定的命令列與 Node.js 環境操作能力，對偏好下載即用或照步驟點擊安裝的讀者來說門檻較高。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "付費 API 為 unknown",
+          "難度 4 > 3",
+          "健康度 51 < 60"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "# 任務：試用 GitHub 專案 xikhar/pixelcore\n\n專案網址：https://github.com/xikhar/pixelcore\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：執行自我檢測腳本確認環境是否正常，並透過 Claude Code 叫出第一個像素風格的靜態畫面或 6 秒循環動畫。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\pixelcore` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/xikhar/pixelcore.git \"D:\\sandbox\\pixelcore\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-flash-lite-latest",
+      "lite_model": true
+    }
+  ],
+  "quick_picks": [
+    {
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description_raw": "AI agents that work in your chats - 讓 AI 在對話裡幹活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企業微信, 企微智慧機器人, 公眾號) / 飛書 / 釘釘 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 24663,
+      "stars_this_week": 4981,
+      "stars_this_week_est": null,
+      "health_score": 93,
+      "flags": [],
+      "one_liner": "AI agents that work in your chats - 讓 AI 在對話裡幹活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / T",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description_raw": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 110048,
+      "stars_this_week": 5253,
+      "stars_this_week_est": null,
+      "health_score": 89,
+      "flags": [],
+      "one_liner": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosi",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description_raw": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 19384,
+      "stars_this_week": 8800,
+      "stars_this_week_est": null,
+      "health_score": 82,
+      "flags": [],
+      "one_liner": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_raw": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "category": "AI 與 LLM",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 13122,
+      "stars_this_week": 3924,
+      "stars_this_week_est": null,
+      "health_score": 87,
+      "flags": [],
+      "one_liner": "Autonomous Hacking Agent for Red Team",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description_raw": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "category": "前端與網頁",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 6595,
+      "stars_this_week": 3369,
+      "stars_this_week_est": null,
+      "health_score": 72,
+      "flags": [
+        "沒有正式版本"
+      ],
+      "one_liner": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description_raw": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "category": "系統與基礎建設",
+      "category_model": null,
+      "interests": [
+        "本地網頁小工具",
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 4750,
+      "stars_this_week": 1237,
+      "stars_this_week_est": null,
+      "health_score": 90,
+      "flags": [],
+      "one_liner": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. ",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description_raw": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "category": "效率工具",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 4543,
+      "stars_this_week": 1986,
+      "stars_this_week_est": null,
+      "health_score": 77,
+      "flags": [],
+      "one_liner": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of privat",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description_raw": "Display and control your Android device",
+      "language": "C",
+      "category": "其他",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 157521,
+      "stars_this_week": null,
+      "stars_this_week_est": 1155,
+      "health_score": 86,
+      "flags": [],
+      "one_liner": "Display and control your Android device",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description_raw": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "language": "Python",
+      "category": "開發工具",
+      "category_model": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 66431,
+      "stars_this_week": 1521,
+      "stars_this_week_est": null,
+      "health_score": 76,
+      "flags": [],
+      "one_liner": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    },
+    {
+      "full_name": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description_raw": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "category": "系統與基礎建設",
+      "category_model": null,
+      "interests": [],
+      "stars_total": 18144,
+      "stars_this_week": 1582,
+      "stars_this_week_est": null,
+      "health_score": 73,
+      "flags": [],
+      "one_liner": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "risk_flag": null,
+      "difficulty": null,
+      "windows_ok": "unknown",
+      "needs_paid_api": "unknown",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "付費 API 為 unknown",
+          "難度未知",
+          "介紹不是 AI 產生"
+        ],
+        "maybe_fit": false
+      },
+      "model": null,
+      "one_liner_status": "fallback",
+      "lite_model": false
+    }
+  ],
+  "week": "2026-W51"
+}
