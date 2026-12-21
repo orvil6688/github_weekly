@@ -1,0 +1,849 @@
+{
+  "period": "2026-W52",
+  "period_type": "weekly",
+  "generated_at": "2026-12-21T13:51:32+08:00",
+  "coverage": {
+    "from": "2026-12-14",
+    "to": "2026-12-21"
+  },
+  "source": "trending",
+  "candidate_count": 122,
+  "excluded_count": 11,
+  "projects": [
+    {
+      "rank": 1,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 1,
+        "matched_interest": null,
+        "composite": 93.5,
+        "age_days": 562,
+        "stars_per_day": 38,
+        "momentum": 9491,
+        "momentum_est": false
+      },
+      "category": "資安",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_raw": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars_total": 21236,
+      "stars_this_week": 9491,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 87,
+        "last_push_days": 0,
+        "commits_30d": 296,
+        "open_issues": 81,
+        "contributors": 25,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "自動化紅隊滲透測試與資安攻擊模擬的 AI 代理系統。",
+        "problem": "傳統資安掃描工具只會跑固定指令、列出清單，無法像真正的駭客一樣靈活串連多個攻擊步驟、突破防線。這個專案提供一個能自主規劃並執行完整攻擊鏈的 AI 代理，模擬真實網路攻擊與滲透測試。",
+        "features": [
+          "自主執行真實攻擊鏈（包含情資蒐集、漏洞利用、權限提升與橫向移動）",
+          "支援互動式終端機操作與持續的提示詞偵測",
+          "透過 Docker 沙盒隔離運作，確保測試環境安全"
+        ],
+        "audience": "資訊安全從業人員、紅隊測試專家，以及對 AI 攻擊模擬有興趣的研究者。",
+        "getting_started": "在 Windows 上需先安裝 Docker，接著透過 PowerShell 下載官方安裝腳本並執行，完成設定精靈後即可在終端機啟動使用。",
+        "tech_stack": "Python, Docker Compose, LangGraph, PostgreSQL, Neo4j",
+        "why_trending": "在開源社羣中以高達 98% 的基準測試通過率迅速竄紅，被視為超越傳統陽春腳本的專業級自主滲透測試工具。"
+      },
+      "practicality": {
+        "difficulty": 4,
+        "windows_ok": "yes",
+        "needs_gpu": "unknown",
+        "needs_paid_api": "optional",
+        "needs_coding": "none",
+        "verdict": "雖然安裝步驟算清楚，但涉及複雜的 Docker 環境與資安滲透工具，對非工程師來說門檻偏高，需謹慎評估。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "可以研究它是如何利用 LangGraph 架構來串連多步驟任務，學習如何打造會自己規劃並動態調整步驟的複雜 AI 代理。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "紅隊",
+          "explain": "模擬惡意駭客攻擊手法來測試企業資安防禦能力的團隊。"
+        },
+        {
+          "term": "Docker",
+          "explain": "一種能把軟體及其所有相依環境打包在獨立容器中執行的技術，確保在不同電腦上都能順利運作。"
+        },
+        {
+          "term": "攻擊鏈",
+          "explain": "駭客發動攻擊時的一系列標準步驟，從最初的偵查、入侵到取得系統最高權限。"
+        },
+        {
+          "term": "沙盒",
+          "explain": "一個與主電腦系統隔離的安全執行環境，就算裡面出狀況也不會波及整台電腦。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "法律",
+          "scope": "主要用途",
+          "note": "本工具用於資安滲透測試與駭客攻擊模擬，若未取得合法授權就對他人系統使用，將違反法律。"
+        },
+        {
+          "type": "資安",
+          "scope": "主要用途",
+          "note": "操作不當可能會對測試目標網路造成癱瘓或資料損毀。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "這是一套專門用於資安滲透測試的複雜工具，需要安裝 Docker 並在終端機操作，與讀者偏好的下載即用或簡單網頁小工具不符。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 3",
+          "主要用途有法律風險",
+          "主要用途有資安風險"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【法律｜主要用途】本工具用於資安滲透測試與駭客攻擊模擬，若未取得合法授權就對他人系統使用，將違反法律。\n- 【資安｜主要用途】操作不當可能會對測試目標網路造成癱瘓或資料損毀。\n\n# 任務：試用 GitHub 專案 BitterSecurity/Decepticon\n\n專案網址：https://github.com/BitterSecurity/Decepticon\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：透過 PowerShell 執行安裝腳本，並輸入 decepticon 啟動核心服務與終端機互動介面。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\Decepticon` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/BitterSecurity/Decepticon.git \"D:\\sandbox\\Decepticon\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-flash-lite-latest",
+      "lite_model": true
+    },
+    {
+      "rank": 2,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 2,
+        "matched_interest": null,
+        "composite": 94.0,
+        "age_days": 286,
+        "stars_per_day": 389,
+        "momentum": 9437,
+        "momentum_est": false
+      },
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description_raw": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars_total": 111166,
+      "stars_this_week": 9437,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 89,
+        "last_push_days": 0,
+        "commits_30d": 1783,
+        "open_issues": 303,
+        "contributors": 189,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "用 HTML 寫影片並支援 AI 代理自動剪輯的開源影片編輯工具。",
+        "problem": "傳統影片剪輯軟體調整細節手續繁瑣，且無法輕鬆用程式或指令批次產生動畫。 HyperFrames 讓使用者能用 HTML/CSS 刻出畫面，並直接將其渲染成 MP4 影片。",
+        "features": [
+          "提供 Windows/Mac 桌面 App 與網頁版，可用文字指示讓 AI 代理幫忙修改特定字幕或片段",
+          "支援與 Claude Code 等 AI 代理工具整合，輸入指令即可自動產生與編修影片",
+          "以網頁技術（HTML、CSS、JS）為核心，能精準渲染出高畫質且影音同步的 MP4 檔"
+        ],
+        "audience": "想製作社羣影片、產品宣傳片，或想利用 Claude Code 自動化影片生成流程創作者與開發者。",
+        "getting_started": "可以先到官網免費註冊帳號體驗網頁版，或直接下載 Windows 桌面版 App 安裝開啟；若要配合 Claude Code，可在命令列新增 skills 即可開始使用。",
+        "tech_stack": "TypeScript, JavaScript, CSS, HTML, Puppeteer, GSAP, FFmpeg",
+        "why_trending": "由知名 AI 影片平台 HeyGen 開源推出，主打可以直接讓 Claude Code 等 AI 代理幫你剪輯影片與編寫動態效果，在開發者社羣引發高度關注。"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "unknown",
+        "needs_paid_api": "optional",
+        "needs_coding": "light",
+        "verdict": "相當值得嘗試，桌面版下載即用且可結合讀者慣用的 Claude Code，唯需留意付費模型與著作權規範。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "配合 Claude Code 輸入文章大綱或文字稿，讓 AI 代理自動調用 HyperFrames 產生帶有動態字幕與背景動畫的短影片。"
+        },
+        {
+          "interest": "本地網頁小工具",
+          "idea": "利用你開發的本地網頁介面與 HTML/CSS 畫面，透過 HyperFrames 直接輸出成產品展示或動態宣傳影片。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能夠理解人類的自然語言指示，並自動執行複雜任務（如編寫程式或剪輯影片）的 AI 系統。"
+        },
+        {
+          "term": "HTML",
+          "explain": "用來構建網頁內容與結構的標準標記語言。"
+        },
+        {
+          "term": "MP4",
+          "explain": "最常見且支援度最高的數位影片檔案格式。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "免費帳號提供一次性額度，使用進階 AI 模型（如進階影音生成）需要訂閱付費方案。"
+        },
+        {
+          "type": "版權",
+          "scope": "不當使用",
+          "note": "專案具備重製影片與影片分析功能，若未經授權重製他人影片或使用受保護素材可能構成侵權。"
+        },
+        {
+          "type": "隱私",
+          "scope": "不當使用",
+          "note": "若結合聲音或人物合成功能，未經同意使用他人肖像或聲音可能帶來個人隱私與法律風險。"
+        }
+      ],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "這款工具完美結合了讀者慣用的 Claude Code 與網頁開發經驗，且提供簡單的 Windows 桌面 App，非常適合用於自動化影片產出。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": true
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【費用｜主要用途】免費帳號提供一次性額度，使用進階 AI 模型（如進階影音生成）需要訂閱付費方案。\n- 【版權｜不當使用】專案具備重製影片與影片分析功能，若未經授權重製他人影片或使用受保護素材可能構成侵權。\n- 【隱私｜不當使用】若結合聲音或人物合成功能，未經同意使用他人肖像或聲音可能帶來個人隱私與法律風險。\n\n# 任務：試用 GitHub 專案 heygen-com/hyperframes\n\n專案網址：https://github.com/heygen-com/hyperframes\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：在瀏覽器中開啟 HyperFrames Studio，使用免費帳號輸入一段 prompt 讓 AI 代理產生一個專案，畫面會顯示包含可編輯文字與字幕的影片預覽。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\hyperframes` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/heygen-com/hyperframes.git \"D:\\sandbox\\hyperframes\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 3,
+      "slot": "domain",
+      "matched_interest": "本地網頁小工具",
+      "interests": [
+        "本地網頁小工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 65,
+        "matched_interest": "本地網頁小工具",
+        "composite": 91.2,
+        "age_days": 1781,
+        "stars_per_day": 69,
+        "momentum": 4774,
+        "momentum_est": true
+      },
+      "category": "效率工具",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description_raw": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "stars_total": 123132,
+      "stars_this_week": null,
+      "stars_this_week_est": 4774,
+      "health": {
+        "score": 87,
+        "last_push_days": 0,
+        "commits_30d": 269,
+        "open_issues": 654,
+        "contributors": 463,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "可自託管（Self-hosted）的高效能相片與影片管理系統，類似私有版 Google 相簿。",
+        "problem": "解決手機照片容量不足、不願意每月支付雲端訂閱費用，以及擔心個人私密照片上傳到大公司伺服器有隱私外洩風險的問題。",
+        "features": [
+          "手機照片自動背景備份與多裝置同步瀏覽",
+          "具備 AI 人臉辨識、物件搜尋與地圖地理位置追蹤",
+          "提供 API Key 方便外部程式自動化串接與管理相簿"
+        ],
+        "audience": "想建立私人專屬相簿伺服器、擺脫雲端訂閱費用且重視隱私的使用者。",
+        "getting_started": "需先在 Windows 電腦安裝 Docker 環境，再依照官方文件下載設定檔啟動服務，開啟瀏覽器即可登入使用。",
+        "tech_stack": "TypeScript, Dart, Svelte, NestJS",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": 3,
+        "windows_ok": "yes",
+        "needs_gpu": "optional",
+        "needs_paid_api": "no",
+        "needs_coding": "light",
+        "verdict": "需先了解 Docker 安裝與設定，對於偏好下載即用的非工程師來說初次安裝門檻稍高。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "利用 Immich 提供的 API Key，透過 Python 寫腳本定期將電腦特定資料夾的新照片自動分類上傳至私人相簿中。"
+        },
+        {
+          "interest": "本地網頁小工具",
+          "idea": "配合 Claude Code 撰寫一個本地網頁，串接 Immich API 來讀取相片，製作一個隨機輪播「歷史上的今天」電子相框小工具。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "Self-hosted",
+          "explain": "將軟體安裝在自己的電腦或伺服器上運作，資料完全掌握在自己手中，不依賴第三方雲端服務。"
+        },
+        {
+          "term": "Docker",
+          "explain": "一種軟體打包工具，能將程式需要的元件封裝在一起，讓人在電腦上快速安裝與啟動複雜的伺服器軟體。"
+        },
+        {
+          "term": "API Key",
+          "explain": "一串專屬的通關密碼，能讓你自己寫的 Python 程式代表你的帳號自動操作相簿。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "資安",
+          "scope": "不當使用",
+          "note": "若將自架的相簿服務開放給外網連線，卻未做好防火牆與複雜密碼設定，可能導致私人照片洩漏。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "雖然能搭配 Python 自動化串接 API，但安裝需要設定 Docker 與伺服器環境，不太符合偏好下載即用的安裝需求。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 3 但寫程式需求為 light"
+        ],
+        "badge": false,
+        "has_misuse_risk": true
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【資安｜不當使用】若將自架的相簿服務開放給外網連線，卻未做好防火牆與複雜密碼設定，可能導致私人照片洩漏。\n\n# 任務：試用 GitHub 專案 immich-app/immich\n\n專案網址：https://github.com/immich-app/immich\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：官方提供線上 Demo 網站（demo.immich.app），使用預設帳號 demo@immich.app 與密碼 demo 登入後即可體驗網頁版與手機 App 的相簿管理介面。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\immich` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/immich-app/immich.git \"D:\\sandbox\\immich\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 4,
+      "slot": "domain",
+      "matched_interest": "AI agent 與 LLM 工具",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 8,
+        "matched_interest": "AI agent 與 LLM 工具",
+        "composite": 89.5,
+        "age_days": 516,
+        "stars_per_day": 533,
+        "momentum": 3706,
+        "momentum_est": false
+      },
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description_raw": "The agent that grows with you",
+      "language": "Python",
+      "license": "其他",
+      "stars_total": 274953,
+      "stars_this_week": 3706,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 90,
+        "last_push_days": 0,
+        "commits_30d": 17465,
+        "open_issues": 57987,
+        "contributors": 407,
+        "flags": [
+          "issue 堆積"
+        ]
+      },
+      "intro": {
+        "one_liner": "能記住你的偏好並將複雜任務轉成可重複使用技能的自我進化 AI 代理",
+        "problem": "一般 AI 聊天工具無法長期記住你的習慣，且每次都要重新設定或重複說明。這個專案能讓 AI 隨著使用越用越聰明，自動累積記憶與技能，還能透過 Telegram、Discord 等各種通訊軟體隨時呼叫。",
+        "features": [
+          "支援 Windows、Mac、Linux 以及手機 App，能在多個裝置間延續對話",
+          "具備長期記憶與學習功能，能把複雜任務自動整理成可重複使用的技能",
+          "內建排程功能，可以用日常對話安排自動化任務（如每日報告或備份）"
+        ],
+        "audience": "想在電腦或手機上使用強大 AI 代理、管理自動化任務且習慣使用終端機或簡單安裝指令的進階使用者",
+        "getting_started": "可以下載桌面版應用程式，或是照著官方說明在 Windows 的 PowerShell 輸入一行指令來安裝命令列工具，安裝後就能開始聊天",
+        "tech_stack": "Python, TypeScript, JavaScript",
+        "why_trending": "因為它具備強大的自我學習與記憶閉環，且能與各種通訊軟體無縫整合，在社羣上受到高度關注與大量星標"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "optional",
+        "needs_coding": "none",
+        "verdict": "有提供 Windows 桌面版與 PowerShell 安裝指令，非工程師照步驟可以試用，但需要注意可能會被防毒軟體誤判。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "你可以安裝這個 AI 代理，讓它記住你的寫作風格與專案偏好，並透過指令隨時在電腦或手機上幫你處理日常任務。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "你可以利用它的內建排程與對話介面，設定自動執行一些日常瑣事或定期檢查，不需要自己從頭寫 Python 程式。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能自主理解你的指令、使用工具並幫你完成複雜任務的智慧化系統。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "如果連接了需要付費的 AI 模型或第三方 API，頻繁使用可能會產生額外費用。"
+        }
+      ],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "因為讀者平時有用 Claude Code 開發 Python bot 的經驗，對於命令列操作和 AI 工具相當熟悉，很適合用來體驗這款功能完整的 AI 代理。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【費用｜主要用途】如果連接了需要付費的 AI 模型或第三方 API，頻繁使用可能會產生額外費用。\n\n# 任務：試用 GitHub 專案 NousResearch/hermes-agent\n\n專案網址：https://github.com/NousResearch/hermes-agent\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：打開終端機或桌面版，輸入指令開始對話，並嘗試切換模型或設定基本偏好。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\hermes-agent` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/NousResearch/hermes-agent.git \"D:\\sandbox\\hermes-agent\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-flash-lite-latest",
+      "lite_model": true
+    },
+    {
+      "rank": 5,
+      "slot": "rising",
+      "matched_interest": null,
+      "interests": [],
+      "selection": {
+        "slot": "rising",
+        "hot_rank": null,
+        "matched_interest": null,
+        "composite": 73.5,
+        "age_days": 9,
+        "stars_per_day": 278,
+        "momentum": 1945,
+        "momentum_est": true
+      },
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "description_raw": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "license": "MIT",
+      "stars_total": 2501,
+      "stars_this_week": null,
+      "stars_this_week_est": 1945,
+      "health": {
+        "score": 67,
+        "last_push_days": 0,
+        "commits_30d": 13,
+        "open_issues": 4,
+        "contributors": 1,
+        "flags": [
+          "只有一位作者"
+        ]
+      },
+      "intro": {
+        "one_liner": "提供給 AI 代理使用的 630 種 C++ 3D 動畫風格與腳本庫。",
+        "problem": "讓使用者不需操作複雜的 3D 繪圖軟體，改由 AI 代理透過 C++ 程式碼建構場景、打光與動畫，快速生成並渲染 3D 影片片段。",
+        "features": [
+          "收錄 630 種風格的 6 秒 3D 動畫短片與對應的 C++ 原始碼",
+          "提供專用的 AI 代理技能（Skill）檔與 Prompt 範本，可直接餵給 AI 執行",
+          "包含重現 Sora Launch 與 Apple 經典影片的 3D 鏡頭範例"
+        ],
+        "audience": "想探索運用 AI 代理生成 3D 視覺動畫或研究 C++ 程式繪圖的人",
+        "getting_started": "在網頁瀏覽器開啟官方風格庫選取喜愛的視覺樣式，複製配方後，將專案的技能檔案與指令提供給 Claude Code 等 AI 代理即可開始生成。",
+        "tech_stack": "C++, Python, HTML",
+        "why_trending": "展示了 AI 代理精通 C++ 3D 繪畫與渲染的能力，並重現了多個知名 AI 影片鏡頭，引發熱烈關注。"
+      },
+      "practicality": {
+        "difficulty": 4,
+        "windows_ok": "unknown",
+        "needs_gpu": "unknown",
+        "needs_paid_api": "optional",
+        "needs_coding": "light",
+        "verdict": "雖然概念非常新穎，但涉及 C++ 編譯與 Mac/Linux 渲染環境配置，且部分第三方素材有版權限制，非工程師門檻較高。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "嘗試將專案提供的 Skill 檔掛載到 Claude Code 中，並輸入官方 Prompt，測試讓 AI 代理自動撰寫 C++ 並生成一段幾秒鐘的 3D 動畫 MP4 檔。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能夠理解指令、自主規劃步驟並自動撰寫程式碼來完成任務的 AI 系統。"
+        },
+        {
+          "term": "C++",
+          "explain": "一種適合開發高效率系統與 3D 繪圖運算的程式語言。"
+        },
+        {
+          "term": "渲染",
+          "explain": "將電腦中的 3D 模型與光影數據計算並輸出成圖片或影片的過程。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "版權",
+          "scope": "不當使用",
+          "note": "專案包含重現 OpenAI Sora 與 Apple 的影片片段，這類第三方素材不適用 MIT 授權，隨意商業使用可能侵權。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "專案需要設定 C++ 編譯環境，且渲染說明主要針對 Mac/Linux，對偏好下載即用與 Windows 環境的非工程師來說設定過於複雜。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "難度 4 > 3"
+        ],
+        "badge": false,
+        "has_misuse_risk": true
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【版權｜不當使用】專案包含重現 OpenAI Sora 與 Apple 的影片片段，這類第三方素材不適用 MIT 授權，隨意商業使用可能侵權。\n\n# 任務：試用 GitHub 專案 petergpt/cpp-3d-styles\n\n專案網址：https://github.com/petergpt/cpp-3d-styles\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：給予 AI 代理一段渡輪離去與水面倒影的描述指令，讓 AI 代理產出一段 12 秒的 MP4 影片與可編輯的 C++ 原始碼。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\cpp-3d-styles` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/petergpt/cpp-3d-styles.git \"D:\\sandbox\\cpp-3d-styles\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    }
+  ],
+  "quick_picks": [
+    {
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description_raw": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "category": "系統與基礎建設",
+      "category_model": "gemini-3.5-flash",
+      "interests": [],
+      "stars_total": 66400,
+      "stars_this_week": 2013,
+      "stars_this_week_est": null,
+      "health_score": 100,
+      "flags": [],
+      "one_liner": "為支援的車款升級自動駕駛輔助功能與機器人作業系統。",
+      "risk_flag": "需要高權限",
+      "difficulty": 4,
+      "windows_ok": "no",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "這是一款硬體導向的汽車駕駛輔助系統，與你的軟體與 Python 開發需求無關。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 no",
+          "難度 4 > 2",
+          "有風險標籤「需要高權限」"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description_raw": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "本地網頁小工具"
+      ],
+      "stars_total": 131842,
+      "stars_this_week": null,
+      "stars_this_week_est": 4613,
+      "health_score": 88,
+      "flags": [],
+      "one_liner": "本地運行的 AI 語音工具，提供聲音複製、配音與逐字稿功能。",
+      "risk_flag": "聲音冒用疑慮",
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "具備完整 GUI 介面與本地運行特性，符合你對 AI 工具的興趣且無須複雜設定。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "有風險標籤「聲音冒用疑慮」"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description_raw": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+      "language": "Python",
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 2498,
+      "stars_this_week": null,
+      "stars_this_week_est": 8743,
+      "health_score": 82,
+      "flags": [
+        "成長異常"
+      ],
+      "one_liner": "專為 AI 代理設計的輕量化 3D 模型與光線追蹤渲染引擎。",
+      "risk_flag": null,
+      "difficulty": 3,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "支援單一檔執行與 MCP 協定，符合你使用 Claude Code 與 AI 代理工具的需求。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 3 > 2",
+          "成長異常"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description_raw": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "HTML/JS 小遊戲"
+      ],
+      "stars_total": 15453,
+      "stars_this_week": 3324,
+      "stars_this_week_est": null,
+      "health_score": 90,
+      "flags": [],
+      "one_liner": "使用 Rust 語言重寫的創世神 Minecraft 遊戲客戶端。",
+      "risk_flag": null,
+      "difficulty": 1,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "這是一款 Rust 重寫的遊戲客戶端，與你偏好的 Python 自動化及 AI 開發方向無關。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description_raw": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "category": "效率工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "本地網頁小工具"
+      ],
+      "stars_total": 95887,
+      "stars_this_week": 1992,
+      "stars_this_week_est": null,
+      "health_score": 92,
+      "flags": [],
+      "one_liner": "即時全球情勢與市場數據儀表板，支援 AI 代理與 MCP。",
+      "risk_flag": null,
+      "difficulty": 1,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "提供現成網頁儀表板與 MCP 服務，符合你對 AI 代理與數據監控的興趣。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description_raw": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "category": "開發工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 43360,
+      "stars_this_week": 4725,
+      "stars_this_week_est": null,
+      "health_score": 79,
+      "flags": [],
+      "one_liner": "降低程式碼 AI 代理上下文消耗的本地免費外掛模組。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "能直接整合至你的 Claude Code 環境，有效減少 AI 代理開發時的上下文長度。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description_raw": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "interests": [],
+      "stars_total": 4683,
+      "stars_this_week": null,
+      "stars_this_week_est": 8680,
+      "health_score": 76,
+      "flags": [],
+      "one_liner": "Google 開源的 3D 人體頭部模型與感知推論模型庫。",
+      "risk_flag": null,
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "此專案為複雜的 3D 學術研究模型，安裝與維護難度高且不符合你照步驟安裝的偏好。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description_raw": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "language": "Rust",
+      "category": "系統與基礎建設",
+      "category_model": "gemini-3.5-flash",
+      "interests": [],
+      "stars_total": 166294,
+      "stars_this_week": 2140,
+      "stars_this_week_est": null,
+      "health_score": 84,
+      "flags": [],
+      "one_liner": "基於 Tauri 開發的跨平台 Clash 網路代理桌面用戶端。",
+      "risk_flag": null,
+      "difficulty": 1,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "雖然在 Windows 上安裝簡單，但這是一款網路代理工具，與你的開發與自動化興趣無關。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description_raw": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 41743,
+      "stars_this_week": 1707,
+      "stars_this_week_est": null,
+      "health_score": 92,
+      "flags": [],
+      "one_liner": "一鍵檢測電腦硬體規格，並推薦適合運行的本地 AI 模型。",
+      "risk_flag": null,
+      "difficulty": 1,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "操作簡單且支援 Windows，方便你快速評估電腦能運行哪些本地 LLM 工具。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description_raw": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 7326,
+      "stars_this_week": 4287,
+      "stars_this_week_est": null,
+      "health_score": 74,
+      "flags": [],
+      "one_liner": "讓程式碼 AI 代理透過代碼製作電影級產品宣傳片與動畫。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "可作為 Claude Code 的技能外掛使用，適合你利用 AI 代理自動化生成動態影片。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    }
+  ],
+  "week": "2026-W52"
+}

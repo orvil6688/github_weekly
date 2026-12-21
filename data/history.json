@@ -599,6 +599,81 @@
       "week": "2026-W51",
       "full_name": "xtool-org/xtool",
       "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "BitterSecurity/Decepticon",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "heygen-com/hyperframes",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "immich-app/immich",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "NousResearch/hermes-agent",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "petergpt/cpp-3d-styles",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "commaai/openpilot",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "debpalash/VoiceStudio",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "Bndrwe/bob",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "horizon-rust/horizon",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "koala73/worldmonitor",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "mksglu/context-mode",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "google/GNM",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "clash-verge-rev/clash-verge-rev",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "AlexsJones/llmfit",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-W52",
+      "full_name": "Leonxlnx/cinetic",
+      "tier": "quick"
     }
   ]
 }
