@@ -1,0 +1,869 @@
+{
+  "period": "2026-12",
+  "period_type": "monthly",
+  "generated_at": "2027-01-01T17:58:06+08:00",
+  "coverage": {
+    "from": "2026-12-02",
+    "to": "2027-01-01"
+  },
+  "source": "trending",
+  "candidate_count": 135,
+  "excluded_count": 9,
+  "projects": [
+    {
+      "rank": 1,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 1,
+        "matched_interest": null,
+        "composite": 88.1,
+        "age_days": 80,
+        "stars_per_day": 587,
+        "momentum": 43254,
+        "momentum_est": false
+      },
+      "category": "系統與基礎建設",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description_raw": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "stars_total": 46959,
+      "stars_this_week": 43254,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 77,
+        "last_push_days": 0,
+        "commits_30d": 1164,
+        "open_issues": 279,
+        "contributors": 87,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "界面現代、啟動極快且支援歷史紀錄與 AI 查詢的 Windows 工作管理員。",
+        "problem": "傳統 Windows 工作管理員開啟較慢且無法保留歷史數據，當電腦卡頓或檔案被鎖定時難以快速排查原因。Argus 提供極速的回應速度、歷史數據回溯，並能輕鬆找出佔用檔案或連接埠的程式。",
+        "features": [
+          "提供直覺的進程管理，可拖入檔案排查佔用程式或搜尋連接埠",
+          "支援長達 30 天的硬體效能歷史回溯，隨時查看過往最耗資源的程式",
+          "支援 MCP 協定，能讓本機 AI 工具直接查詢系統狀態與效能數據"
+        ],
+        "audience": "希望快速排查電腦卡頓、解除檔案佔用，或想讓 AI 輔助系統診斷的 Windows 使用者。",
+        "getting_started": "前往 GitHub Releases 或官方網站下載安裝檔（或免安裝軟體包），執行後即可直接使用，也可設定快捷鍵替代系統預設的工作管理員。",
+        "tech_stack": "Rust、GPUI Kit、Windows 原生 API",
+        "why_trending": "具備極高的啟動效率與流暢動畫，並解決了原生工作管理員無法回溯歷史資料的痛點，加上率先整合 AI 存取介面而大受好評。"
+      },
+      "practicality": {
+        "difficulty": 1,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "完全不需要編寫程式，下載即用，非常適合做為 Windows 系統的常駐輔助工具。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "開啟 Argus 的 AI 存取功能並設定 MCP 連結。當你透過 Claude Code 開發或執行 AI 代理時，若系統出現延遲，可以直接詢問 Claude 幫忙查詢剛才哪些程式佔用了過多 CPU 或記憶體。"
+        },
+        {
+          "interest": "Python 自動化與 bot",
+          "idea": "在測試 Python bot 或爬蟲時，常會遇到 Port 被佔用或檔案無法存取的狀況。直接把被鎖定的檔案拖入 Argus，就能立刻查出是哪個背景殘留的 Python 進程並一鍵結束它。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "進程",
+          "explain": "電腦中正在執行的程式或背景任務（台灣常稱為處理程序）。"
+        },
+        {
+          "term": "連接埠",
+          "explain": "電腦與網路通訊時對外的虛擬通道編號（如 Port 8080）。"
+        },
+        {
+          "term": "MCP",
+          "explain": "一種讓 AI 工具能夠安全讀取外部軟體資料與狀態的標準連線協定。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "隱私",
+          "scope": "不當使用",
+          "note": "若開啟 AI 存取功能，本機 AI 客戶端讀取的系統效能資料可能會被上傳至該 AI 的伺服器，需留意所用 AI 服務的隱私政策。"
+        }
+      ],
+      "trial_prompt": "## ⚠ 注意事項\n- 【隱私｜不當使用】若開啟 AI 存取功能，本機 AI 客戶端讀取的系統效能資料可能會被上傳至該 AI 的伺服器，需留意所用 AI 服務的隱私政策。\n\n# 任務：試用 GitHub 專案 Ray-lea/Argus\n\n專案網址：https://github.com/Ray-lea/Argus\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：下載並開啟免安裝版 Argus，觀察流暢流動的 CPU 效能曲線，並嘗試搜尋並結束一個測試用的程式進程。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\Argus` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/Ray-lea/Argus.git \"D:\\sandbox\\Argus\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "這款工具下載即用、完美支援 Windows，且整合了你平常使用的 Claude Code 所需要的 MCP 介面，能有效輔助開發與除錯。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": true
+      },
+      "reused_from": "2026-W51",
+      "lite_model": false
+    },
+    {
+      "rank": 2,
+      "slot": "hot",
+      "matched_interest": null,
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "本地網頁小工具",
+        "Python 自動化與 bot"
+      ],
+      "selection": {
+        "slot": "hot",
+        "hot_rank": 2,
+        "matched_interest": null,
+        "composite": 96.7,
+        "age_days": 84,
+        "stars_per_day": 729,
+        "momentum": 34539,
+        "momentum_est": false
+      },
+      "category": "資安",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description_raw": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "stars_total": 61275,
+      "stars_this_week": 34539,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 95,
+        "last_push_days": 0,
+        "commits_30d": 2074,
+        "open_issues": 325,
+        "contributors": 246,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "能自動執行網路安全滲透測試的 AI 代理系統。",
+        "problem": "傳統資安漏洞檢測需要專家手動操作複雜工具並整理報告。ARTEX 透過 AI 代理自主規劃測試步驟、執行資安工具，並將所有流量與數據保留為漏洞證據。",
+        "features": [
+          "AI 代理自動拆解目標並執行攻擊測試",
+          "雙圖譜架構記錄目標資產與測試軌跡",
+          "內建流量側錄與瀏覽器擴充套件收集檢測證據"
+        ],
+        "audience": "資安研究人員、網路安全工程師與資安自動化團隊。",
+        "getting_started": "需安裝 Docker，複製專案環境設定檔後以命令列啟動 Docker 容器，並登入網頁控制台輸入初始化金鑰。",
+        "tech_stack": "Go, TypeScript (Next.js), PostgreSQL, Docker",
+        "why_trending": "結合熱門的 AI 代理自主能力與資安滲透測試自動化，並提供透明可稽核的測試證據。"
+      },
+      "practicality": {
+        "difficulty": 4,
+        "windows_ok": "yes",
+        "needs_gpu": "optional",
+        "needs_paid_api": "optional",
+        "needs_coding": "light",
+        "verdict": "需要設定 Docker 環境且具備專業資安攻擊功能與法律風險，非工程師不需特別安裝。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "學習專案中的多 AI 代理分工架構（規劃者與執行者），了解如何設計能自主拆解目標並呼叫工具的 AI 自動化工作流。"
+        },
+        {
+          "interest": "瀏覽器擴充與 userscript",
+          "idea": "參考專案內建的瀏覽器擴充套件，了解如何側錄網頁的 HTTP 請求與回應數據並傳送到本地端處理。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "滲透測試",
+          "explain": "模擬駭客攻擊手法對網路或系統進行安全漏洞檢測的過程。"
+        },
+        {
+          "term": "AI 代理",
+          "explain": "能自主思考、拆解目標並呼叫外部工具來達成任務的 AI 系統。"
+        },
+        {
+          "term": "Docker",
+          "explain": "一種將軟體及其執行環境打包成容器的技術，方便在不同電腦上快速安裝與運作。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "法律",
+          "scope": "主要用途",
+          "note": "本軟體包含漏洞掃描與主動攻擊測試功能，對未經授權的網站進行測試屬於違法行為。"
+        },
+        {
+          "type": "隱私",
+          "scope": "不當使用",
+          "note": "使用瀏覽器套件進行流量側錄時，可能會意外擷取並儲存個人登入憑證與敏感傳輸內容。"
+        },
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "若設定付費的 OpenAI 或 Anthropic API，AI 代理進行大量自動化探索時可能產生非預期的 API 帳單。"
+        }
+      ],
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "這是一款專業的資安滲透測試工具且需透過 Docker 命令列部署，不符合讀者偏好下載即用或簡單步驟安裝的軟體需求。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 3",
+          "主要用途有法律風險"
+        ],
+        "badge": false,
+        "has_misuse_risk": true
+      },
+      "trial_prompt": "## ⚠ 注意事項\n- 【法律｜主要用途】本軟體包含漏洞掃描與主動攻擊測試功能，對未經授權的網站進行測試屬於違法行為。\n- 【隱私｜不當使用】使用瀏覽器套件進行流量側錄時，可能會意外擷取並儲存個人登入憑證與敏感傳輸內容。\n- 【費用｜主要用途】若設定付費的 OpenAI 或 Anthropic API，AI 代理進行大量自動化探索時可能產生非預期的 API 帳單。\n\n# 任務：試用 GitHub 專案 BaaRai/ARTEX\n\n專案網址：https://github.com/BaaRai/ARTEX\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：透過 Docker Compose 成功啟動服務，並能開啟 http://localhost:8787 顯示登入畫面。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\ARTEX` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/BaaRai/ARTEX.git \"D:\\sandbox\\ARTEX\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    },
+    {
+      "rank": 3,
+      "slot": "domain",
+      "matched_interest": "AI agent 與 LLM 工具",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 4,
+        "matched_interest": "AI agent 與 LLM 工具",
+        "composite": 94.4,
+        "age_days": 297,
+        "stars_per_day": 397,
+        "momentum": 24932,
+        "momentum_est": false
+      },
+      "category": "遊戲與圖形",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description_raw": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars_total": 117818,
+      "stars_this_week": 24932,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 92,
+        "last_push_days": 0,
+        "commits_30d": 1707,
+        "open_issues": 266,
+        "contributors": 238,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "用 HTML 寫影片並支援 AI 代理自動剪輯的開源影片編輯工具。",
+        "problem": "傳統影片剪輯軟體調整細節手續繁瑣，且無法輕鬆用程式或指令批次產生動畫。 HyperFrames 讓使用者能用 HTML/CSS 刻出畫面，並直接將其渲染成 MP4 影片。",
+        "features": [
+          "提供 Windows/Mac 桌面 App 與網頁版，可用文字指示讓 AI 代理幫忙修改特定字幕或片段",
+          "支援與 Claude Code 等 AI 代理工具整合，輸入指令即可自動產生與編修影片",
+          "以網頁技術（HTML、CSS、JS）為核心，能精準渲染出高畫質且影音同步的 MP4 檔"
+        ],
+        "audience": "想製作社羣影片、產品宣傳片，或想利用 Claude Code 自動化影片生成流程創作者與開發者。",
+        "getting_started": "可以先到官網免費註冊帳號體驗網頁版，或直接下載 Windows 桌面版 App 安裝開啟；若要配合 Claude Code，可在命令列新增 skills 即可開始使用。",
+        "tech_stack": "TypeScript, JavaScript, CSS, HTML, Puppeteer, GSAP, FFmpeg",
+        "why_trending": "由知名 AI 影片平台 HeyGen 開源推出，主打可以直接讓 Claude Code 等 AI 代理幫你剪輯影片與編寫動態效果，在開發者社羣引發高度關注。"
+      },
+      "practicality": {
+        "difficulty": 2,
+        "windows_ok": "yes",
+        "needs_gpu": "unknown",
+        "needs_paid_api": "optional",
+        "needs_coding": "light",
+        "verdict": "相當值得嘗試，桌面版下載即用且可結合讀者慣用的 Claude Code，唯需留意付費模型與著作權規範。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "配合 Claude Code 輸入文章大綱或文字稿，讓 AI 代理自動調用 HyperFrames 產生帶有動態字幕與背景動畫的短影片。"
+        },
+        {
+          "interest": "本地網頁小工具",
+          "idea": "利用你開發的本地網頁介面與 HTML/CSS 畫面，透過 HyperFrames 直接輸出成產品展示或動態宣傳影片。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能夠理解人類的自然語言指示，並自動執行複雜任務（如編寫程式或剪輯影片）的 AI 系統。"
+        },
+        {
+          "term": "HTML",
+          "explain": "用來構建網頁內容與結構的標準標記語言。"
+        },
+        {
+          "term": "MP4",
+          "explain": "最常見且支援度最高的數位影片檔案格式。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "免費帳號提供一次性額度，使用進階 AI 模型（如進階影音生成）需要訂閱付費方案。"
+        },
+        {
+          "type": "版權",
+          "scope": "不當使用",
+          "note": "專案具備重製影片與影片分析功能，若未經授權重製他人影片或使用受保護素材可能構成侵權。"
+        },
+        {
+          "type": "隱私",
+          "scope": "不當使用",
+          "note": "若結合聲音或人物合成功能，未經同意使用他人肖像或聲音可能帶來個人隱私與法律風險。"
+        }
+      ],
+      "trial_prompt": "## ⚠ 注意事項\n- 【費用｜主要用途】免費帳號提供一次性額度，使用進階 AI 模型（如進階影音生成）需要訂閱付費方案。\n- 【版權｜不當使用】專案具備重製影片與影片分析功能，若未經授權重製他人影片或使用受保護素材可能構成侵權。\n- 【隱私｜不當使用】若結合聲音或人物合成功能，未經同意使用他人肖像或聲音可能帶來個人隱私與法律風險。\n\n# 任務：試用 GitHub 專案 heygen-com/hyperframes\n\n專案網址：https://github.com/heygen-com/hyperframes\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：在瀏覽器中開啟 HyperFrames Studio，使用免費帳號輸入一段 prompt 讓 AI 代理產生一個專案，畫面會顯示包含可編輯文字與字幕的影片預覽。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\hyperframes` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/heygen-com/hyperframes.git \"D:\\sandbox\\hyperframes\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "這款工具完美結合了讀者慣用的 Claude Code 與網頁開發經驗，且提供簡單的 Windows 桌面 App，非常適合用於自動化影片產出。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "badge": true,
+        "has_misuse_risk": true
+      },
+      "reused_from": "2026-W52",
+      "lite_model": false
+    },
+    {
+      "rank": 4,
+      "slot": "domain",
+      "matched_interest": "股票與量化交易",
+      "interests": [
+        "股票與量化交易",
+        "AI agent 與 LLM 工具"
+      ],
+      "selection": {
+        "slot": "domain",
+        "hot_rank": 29,
+        "matched_interest": "股票與量化交易",
+        "composite": 86.0,
+        "age_days": 274,
+        "stars_per_day": 165,
+        "momentum": 5926,
+        "momentum_est": false
+      },
+      "category": "金融與交易",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description_raw": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "license": "MIT",
+      "stars_total": 45106,
+      "stars_this_week": 5926,
+      "stars_this_week_est": null,
+      "health": {
+        "score": 100,
+        "last_push_days": 0,
+        "commits_30d": 517,
+        "open_issues": 130,
+        "contributors": 206,
+        "flags": []
+      },
+      "intro": {
+        "one_liner": "用自然語言進行股票量化分析、策略回測與模擬交易的 AI 代理工具。",
+        "problem": "傳統股票研究與量化交易需要撰寫複雜程式碼和整理財務數據。這個專案用自然語言就能幫你分析公司財報、建立交易策略並執行歷史回測與模擬下單。",
+        "features": [
+          "用自然語言建立並回測股票交易策略",
+          "自動比對多份財報與法說會內容並提出研究分析",
+          "提供圖形化網頁介面與模擬交易功能"
+        ],
+        "audience": "對股票投資、量化交易及 AI 代理應用有興趣的投資人或開發者。",
+        "getting_started": "在 Windows 電腦安裝 Python 3.11 以上版本後，透過 pip 安裝 vibe-trading-ai 套件即可啟動服務並開啟網頁介面。",
+        "tech_stack": "Python, FastAPI, React",
+        "why_trending": "在 GitHub 上佔據回測與量化交易話題榜首，結合了最新的 AI 代理與自然語言量化研究功能。"
+      },
+      "practicality": {
+        "difficulty": 3,
+        "windows_ok": "yes",
+        "needs_gpu": "optional",
+        "needs_paid_api": "yes",
+        "needs_coding": "light",
+        "verdict": "適合想用自然語言做量化研究且有付費 API 的讀者，但需注意 API 費用與交易風險。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "股票與量化交易",
+          "idea": "利用這個工具用自然語言描述你的選股邏輯，讓 AI 代理自動抓取歷史數據進行策略回測，並觀察策略在過往市場中的表現。"
+        },
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "配合 Claude Code 參考其架構，開發能自動追蹤財報變動並發送摘要通知的個人股市追蹤工具。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "AI 代理",
+          "explain": "能自主理解目標、規劃步驟並調用工具來完成複雜任務的 AI 系統。"
+        },
+        {
+          "term": "回測",
+          "explain": "用歷史股價與財務數據來驗證交易策略在過去是否能賺錢。"
+        },
+        {
+          "term": "模擬交易",
+          "explain": "不使用真實金錢，用虛擬資金進行即時市場下單與績效追蹤。"
+        }
+      ],
+      "risk_notes": [
+        {
+          "type": "費用",
+          "scope": "主要用途",
+          "note": "進行市場研究與策略回測時會頻繁呼叫大語言模型 API，可能產生額外的 API 費用。"
+        },
+        {
+          "type": "法律",
+          "scope": "不當使用",
+          "note": "AI 生成的投資分析與回測數據不保證獲利，直接用於真實資金下單可能面臨財產損失風險。"
+        }
+      ],
+      "trial_prompt": "## ⚠ 注意事項\n- 【費用｜主要用途】進行市場研究與策略回測時會頻繁呼叫大語言模型 API，可能產生額外的 API 費用。\n- 【法律｜不當使用】AI 生成的投資分析與回測數據不保證獲利，直接用於真實資金下單可能面臨財產損失風險。\n\n# 任務：試用 GitHub 專案 HKUDS/Vibe-Trading\n\n專案網址：https://github.com/HKUDS/Vibe-Trading\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：完成 pip 安裝並啟動服務後，能在瀏覽器打開網頁介面並看到數據庫與對話框。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\Vibe-Trading` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/HKUDS/Vibe-Trading.git \"D:\\sandbox\\Vibe-Trading\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- ⚠ 這個專案很可能需要付費 API 金鑰：遇到要填金鑰的步驟就停止，先問我，不要自己申請或填入。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "對於平時會用 Claude Code 寫 Python 工具且關注股票量化交易的讀者，能作為建立選股策略與學習 AI 代理應用的現成工具。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "付費 API 為 yes",
+          "難度 3 但寫程式需求為 light"
+        ],
+        "badge": false,
+        "has_misuse_risk": true
+      },
+      "reused_from": "2026-W53",
+      "lite_model": false
+    },
+    {
+      "rank": 5,
+      "slot": "rising",
+      "matched_interest": null,
+      "interests": [],
+      "selection": {
+        "slot": "rising",
+        "hot_rank": null,
+        "matched_interest": null,
+        "composite": 76.7,
+        "age_days": 11,
+        "stars_per_day": 634,
+        "momentum": 19033,
+        "momentum_est": true
+      },
+      "category": "前端與網頁",
+      "category_model": "gemini-3.5-flash",
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description_raw": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python",
+      "license": "MIT",
+      "stars_total": 6979,
+      "stars_this_week": null,
+      "stars_this_week_est": 19033,
+      "health": {
+        "score": 59,
+        "last_push_days": 3,
+        "commits_30d": 15,
+        "open_issues": 8,
+        "contributors": 3,
+        "flags": [
+          "沒有正式版本"
+        ]
+      },
+      "intro": {
+        "one_liner": "收錄超過 500 款 App 的介面互動動畫與設計指南資料庫。",
+        "problem": "在開發網頁或小工具時，往往難以設計出如主流 App 般流暢的介面動畫與互動效果。這個專案整理了大量真實軟體的 UI 互動動態與規格檔，方便開發者與 AI 參考。",
+        "features": [
+          "收錄 500+ 款熱門 App 的 2,400+ 種介面互動錄影",
+          "提供詳細的介面轉換與動態細節指南 (DESIGN.md)",
+          "內建給 AI 代理閱讀的索引結構與提示詞範例"
+        ],
+        "audience": "UI 設計師、前端開發者，以及使用 AI 代理輔助打造網頁介面的使用者。",
+        "getting_started": "直接造訪 openui.lol 網站線上瀏覽，或是把專案檔案連結與 README 中的提示詞交給 AI 代理讀取。",
+        "tech_stack": "Python, JavaScript, CSS, Markdown",
+        "why_trending": "資料不足"
+      },
+      "practicality": {
+        "difficulty": 1,
+        "windows_ok": "yes",
+        "needs_gpu": "no",
+        "needs_paid_api": "no",
+        "needs_coding": "none",
+        "verdict": "適合當作介面參考字典，不需要撰寫或安裝複雜程式碼即可使用。"
+      },
+      "ideas_for_me": [
+        {
+          "interest": "本地網頁小工具",
+          "idea": "使用 Claude Code 製作本地網頁時，可提供專案中的 DESIGN.md 指南，讓 AI 幫你寫出接近熱門 App 的按鈕與選單動畫。"
+        },
+        {
+          "interest": "AI agent 與 LLM 工具",
+          "idea": "將專案的 AI 提示詞複製給 Claude Code，讓 AI 代理自動檢索該專案庫並設計出流暢的動態介面組件。"
+        }
+      ],
+      "glossary": [
+        {
+          "term": "介面",
+          "explain": "使用者介面 (UI)，指軟體畫面上供人點擊與操作的視覺元素、選單及排版。"
+        },
+        {
+          "term": "AI 代理",
+          "explain": "能理解指令並自主規劃步驟、調用工具或撰寫程式來完成任務的 AI 系統。"
+        }
+      ],
+      "risk_notes": [],
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "在你透過 Claude Code 開發本地網頁小工具時，能直接作為介面靈感與動態效果的範本庫。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "健康度 59 < 60"
+        ],
+        "badge": false,
+        "has_misuse_risk": false
+      },
+      "trial_prompt": "# 任務：試用 GitHub 專案 21ar/open-ui\n\n專案網址：https://github.com/21ar/open-ui\n目標：只跑 README 官方的最小範例，確認它能在我的 Windows 電腦上運作。\n預期：複製 README 中的 AI 提示詞給 Claude Code，讓它讀取指南並生成動態介面範例。\n\n## 規則（全部必須遵守）\n- 只在 `D:\\sandbox\\open-ui` 這個資料夾裡操作；資料夾不存在就建立。不得讀寫、移動或刪除這個資料夾以外的任何檔案。\n- 用 `git clone https://github.com/21ar/open-ui.git \"D:\\sandbox\\open-ui\"` 取得程式碼。\n- 若官方提供的安裝方式是 .exe、.msi 等安裝程式，或需要安裝到上述資料夾以外的位置：不得自行下載或執行，停止並回報官方下載頁網址、檔案名稱與發布者，由我決定是否自己安裝。\n- 若是 Python 專案，一律先在該資料夾建立虛擬環境（`python -m venv .venv`）再安裝套件，不得裝到全域。Node 專案不得使用 `npm install -g`。\n- 安裝前先閱讀安裝腳本（install.sh、setup.py、package.json 的 scripts 等）與相依清單。若發現可疑行為——下載不明執行檔、要求系統管理員權限、修改系統設定或登錄檔、改動 PATH 以外的系統環境——立刻停止，把可疑內容回報給我。\n- 只執行 README 中官方提供的最小範例。跑出結果後就停止，回報你做了哪些步驟、看到什麼結果；不得自行延伸、修改程式或嘗試其他功能。\n- 需要任何付費 API 金鑰（OpenAI、Anthropic、Google 等）時，先停止並詢問我。\n- 遇到錯誤最多嘗試修正 2 次，仍失敗就停止，回報錯誤訊息與你的判斷。\n\n## 回報格式\n1. 執行了哪些指令\n2. 最小範例的輸出（或截圖說明）\n3. 你對「非工程師能不能自己用」的一句話評語",
+      "intro_status": "ai",
+      "model": "gemini-3.5-flash",
+      "lite_model": false
+    }
+  ],
+  "quick_picks": [
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_raw": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "category": "資安",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 33449,
+      "stars_this_week": 26025,
+      "stars_this_week_est": null,
+      "health_score": 87,
+      "flags": [],
+      "one_liner": "自動化網路安全滲透測試與漏洞攻擊的 AI 代理工具。",
+      "risk_flag": "高權限疑慮",
+      "difficulty": 4,
+      "windows_ok": "unknown",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "這是專門用於紅隊資安滲透測試的工具，不符合您的自動化與開發興趣。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "Windows 支援為 unknown",
+          "難度 4 > 2",
+          "有風險標籤「高權限疑慮」"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description_raw": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "category": "開發工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 116457,
+      "stars_this_week": 14972,
+      "stars_this_week_est": null,
+      "health_score": 89,
+      "flags": [],
+      "one_liner": "將想法與程式碼轉為可互動圖表及網頁的 AI 代理擴充技能。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "支援您使用的 Claude Code，能將想法快速轉換為互動式 HTML 網頁圖表。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description_raw": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 11513,
+      "stars_this_week": 8937,
+      "stars_this_week_est": null,
+      "health_score": 100,
+      "flags": [],
+      "one_liner": "專為 NVIDIA Blackwell 顯卡優化的本機大語言模型推論引擎。",
+      "risk_flag": null,
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "此軟體需要特定的高階顯卡硬體，且安裝與調校門檻偏高。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description_raw": "The agent that grows with you",
+      "language": "Python",
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 278647,
+      "stars_this_week": 12708,
+      "stars_this_week_est": null,
+      "health_score": 90,
+      "flags": [
+        "issue 堆積"
+      ],
+      "one_liner": "具備自我學習與記憶功能，可跨通訊軟體執行的個人 AI 代理助手。",
+      "risk_flag": null,
+      "difficulty": 3,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "符合您對 AI 代理與 LLM 工具的興趣，支援多種通訊平台並可記住偏好。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 3 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description_raw": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "category": "資料與爬蟲",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 89240,
+      "stars_this_week": 11549,
+      "stars_this_week_est": null,
+      "health_score": 92,
+      "flags": [],
+      "one_liner": "幫 AI 代理跨多個熱門社羣平台搜尋與分析最新議題的技能擴充包。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "可搭配您使用的 Claude Code，幫助自動化抓取與整理各大社羣的熱門話題。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description_raw": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 構建你專屬的新聞雷達",
+      "language": "Python",
+      "category": "效率工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 25087,
+      "stars_this_week": 9553,
+      "stars_this_week_est": null,
+      "health_score": 93,
+      "flags": [],
+      "one_liner": "透過 AI 摘要並過濾雜訊的個人化新聞與資訊訂閱雷達。",
+      "risk_flag": null,
+      "difficulty": 3,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "符合您對 Python 自動化與資料擷取的興趣，可自動彙整與摘要網路新聞。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 3 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description_raw": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "category": "前端與網頁",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具"
+      ],
+      "stars_total": 29276,
+      "stars_this_week": 13544,
+      "stars_this_week_est": null,
+      "health_score": 86,
+      "flags": [],
+      "one_liner": "用於快速生成跨平台與通訊軟體互動介面的生成式 UI 開發框架。",
+      "risk_flag": null,
+      "difficulty": 4,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "此專案為開發者導向的 UI 框架，較不適合非工程師照步驟即裝即用。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 4 > 2"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description_raw": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "category": "AI 與 LLM",
+      "category_model": "gemini-3.5-flash",
+      "interests": [],
+      "stars_total": 26434,
+      "stars_this_week": 17221,
+      "stars_this_week_est": null,
+      "health_score": 82,
+      "flags": [],
+      "one_liner": "可將大語言模型分散至顯卡與硬碟執行的本機推論引擎。",
+      "risk_flag": null,
+      "difficulty": 2,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "可在一般 Windows 電腦輕鬆本機執行大語言模型，滿足 LLM 工具的需求。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": true
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description_raw": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
+      "language": "Rust",
+      "category": "效率工具",
+      "category_model": "gemini-3.5-flash",
+      "interests": [
+        "AI agent 與 LLM 工具",
+        "Python 自動化與 bot"
+      ],
+      "stars_total": 7510,
+      "stars_this_week": null,
+      "stars_this_week_est": 13252,
+      "health_score": 86,
+      "flags": [],
+      "one_liner": "賦予 AI 代理螢幕視覺與桌面操控能力的輕量化軟體。",
+      "risk_flag": "高權限疑慮",
+      "difficulty": 3,
+      "windows_ok": "yes",
+      "needs_paid_api": "optional",
+      "recommend": {
+        "llm_says": true,
+        "llm_reason": "能給予您使用的開發 AI 代理自動操控 Windows 桌面的能力。",
+        "gate_passed": false,
+        "gate_fail_reasons": [
+          "難度 3 > 2",
+          "有風險標籤「高權限疑慮」"
+        ],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    },
+    {
+      "full_name": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description_raw": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "language": "Rust",
+      "category": "系統與基礎建設",
+      "category_model": "gemini-3.5-flash",
+      "interests": [],
+      "stars_total": 139018,
+      "stars_this_week": 7124,
+      "stars_this_week_est": null,
+      "health_score": 95,
+      "flags": [],
+      "one_liner": "簡單易用的開源跨平台遠端桌面控制與連線軟體。",
+      "risk_flag": null,
+      "difficulty": 1,
+      "windows_ok": "yes",
+      "needs_paid_api": "no",
+      "recommend": {
+        "llm_says": false,
+        "llm_reason": "此為一般遠端桌面工具，與您的自動化開發及 AI 工具興趣無直接關聯。",
+        "gate_passed": true,
+        "gate_fail_reasons": [],
+        "maybe_fit": false
+      },
+      "model": "gemini-3.5-flash",
+      "one_liner_status": "ai",
+      "lite_model": false
+    }
+  ]
+}

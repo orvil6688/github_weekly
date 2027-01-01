@@ -149,6 +149,81 @@
       "week": "2026-11",
       "full_name": "simbasjungles/free-my-tv",
       "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "Ray-lea/Argus",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "BaaRai/ARTEX",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "heygen-com/hyperframes",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "HKUDS/Vibe-Trading",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "21ar/open-ui",
+      "tier": "featured"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "BitterSecurity/Decepticon",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "tt-a1i/archify",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "jesdga95/basalt",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "NousResearch/hermes-agent",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "mvanhorn/last30days-skill",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "Thysrael/Horizon",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "thesysdev/openui",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "magnitudedev/magnitude",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "lymvista/DeskDive",
+      "tier": "quick"
+    },
+    {
+      "week": "2026-12",
+      "full_name": "rustdesk/rustdesk",
+      "tier": "quick"
     }
   ]
 }
