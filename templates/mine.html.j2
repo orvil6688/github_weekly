@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>GitHub 熱門五選 我的清單</title>
+<style>
+{% include "_style.css.j2" %}
+</style>
+</head>
+<body class="mine">
+<div class="wrap">
+
+<nav class="tabs">
+  <a href="index.html">本週精選</a>
+  <a href="monthly.html">本月精選</a>
+  <a href="mine.html" class="right on">我的清單</a>
+  <a href="history.html">推薦紀錄</a>
+</nav>
+
+<header class="top">
+  <h1>我的清單</h1>
+  <p class="facts" id="summary" tabindex="-1"></p>
+  <noscript><p class="facts">這一頁需要開啟 JavaScript 才能顯示標記。</p></noscript>
+</header>
+
+<div id="mine" hidden>
+  <p class="sr-only" id="moved" role="status"></p>
+  <p class="empty-page" id="no-marks" hidden>還沒有標記。到<a href="index.html">本週精選</a>點選「有興趣」或「已安裝」，就會出現在這裡。</p>
+
+  <section data-group="interested">
+    <h2 class="section" tabindex="-1">有興趣</h2>
+    <p class="m-none">目前沒有專案。</p>
+    <ul class="m-list"></ul>
+  </section>
+  <section data-group="installed">
+    <h2 class="section" tabindex="-1">已安裝</h2>
+    <p class="m-none">目前沒有專案。</p>
+    <ul class="m-list"></ul>
+  </section>
+  <section data-group="dismissed">
+    <details class="m-sec">
+      <summary><h2>沒興趣</h2></summary>
+      <p class="m-none">目前沒有專案。</p>
+      <ul class="m-list"></ul>
+    </details>
+  </section>
+  <section data-group="unmarked">
+    <details class="m-sec">
+      <summary><h2>還沒標記<small id="unmarked-count"></small></h2></summary>
+      <p class="m-none">所有專案都標記過了。</p>
+      {% for key, name in [("badge", "拿過推薦安裝"), ("featured", "曾經精選"), ("quick", "速覽")] %}
+      <div data-sub="{{ key }}">
+        <h3 class="m-sub">{{ name }}<small></small></h3>
+        <ul class="m-list"></ul>
+      </div>
+      {% endfor %}
+    </details>
+  </section>
+
+  <h2 class="section">備份</h2>
+  <p class="backup-note">標記只存在這個瀏覽器，換裝置請先匯出再匯入；清除瀏覽器資料時標記會消失。</p>
+  <div class="backup">
+    <button type="button" class="copy" id="export">匯出</button>
+    <button type="button" class="copy" id="import">匯入</button>
+    <input type="file" id="import-file" accept=".json,application/json" aria-label="選擇要匯入的標記檔案" hidden>
+    <span id="backup-msg" role="status"></span>
+  </div>
+</div>
+
+<footer>
+  清單內容來自每一期的精選與速覽，同一個專案出現過好幾次時，顯示最近一期的介紹。
+</footer>
+</div>
+
+<script type="application/json" id="catalog">{{ catalog|tojson }}</script>
+<script>
+{% include "_marks.js.j2" %}
+</script>
+<script>
+(function () {
+  // catalog 已由 builder 依最近出現的期別由新到舊排好,所以「還沒標記」直接照順序放
+  var catalog = JSON.parse(document.getElementById("catalog").textContent);
+  var byKey = {}, rows = {};
+  catalog.forEach(function (c) { byKey[c.key] = c; });
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function section(name) { return $('[data-group="' + name + '"]'); }
+  function add(parent, tag, cls, text) {
+    var el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text) el.textContent = text;
+    parent.appendChild(el);
+    return el;
+  }
+
+  // 每個 repo 只建立一次,之後改變狀態只是搬到別的區塊
+  function row(key, mark) {
+    if (rows[key]) return rows[key];
+    var c = byKey[key] || mark;
+    var li = document.createElement("li");
+    li.className = "m-row";
+    var left = add(li, "div"), right = add(li, "div", "m-info");
+    var a = add(left, "a", "q-name");
+    var cut = c.full_name.indexOf("/") + 1;
+    a.append(c.full_name.slice(0, cut), document.createElement("wbr"), c.full_name.slice(cut));
+    a.href = c.url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    add(left, "div", "q-sub");
+    var marks = add(left, "div", "marks");
+    marks.dataset.repo = c.full_name;
+    marks.dataset.url = c.url;
+    buildMarks(marks);
+    if (c.one_liner) add(right, "div", "q-line", c.one_liner);
+    if (c.last_pid) {
+      var link = add(right, "a", "m-link", "查看當期介紹");
+      link.href = "archive/" + c.last_pid + ".html";
+      link.setAttribute("aria-label", "查看 " + c.full_name + " 的當期介紹（" + c.last_pid + "）");
+    }
+    return (rows[key] = li);
+  }
+
+  function dateText(iso) {
+    var d = new Date(iso);
+    return d.getFullYear() + "/" + ("0" + (d.getMonth() + 1)).slice(-2) + "/" + ("0" + d.getDate()).slice(-2);
+  }
+
+  function fill(list, items) {
+    var same = list.children.length === items.length && items.every(function (li, i) { return list.children[i] === li; });
+    if (!same) list.replaceChildren.apply(list, items);
+  }
+
+  function render(data) {
+    var focused = document.activeElement;
+    var groups = { interested: [], installed: [], dismissed: [] }, unmarked = { badge: [], featured: [], quick: [] };
+    Object.keys(data.marks).forEach(function (key) {
+      if (data.marks[key].status) groups[data.marks[key].status].push(key);
+    });
+    function item(key) {
+      var m = data.marks[key], c = byKey[key], li = row(key, m), parts = [];
+      if (c && c.category) parts.push(c.category);
+      if (m && m.status) parts.push(dateText(m.updated_at) + " 標記");
+      $(".q-sub", li).textContent = parts.join(" ｜ ");
+      return li;
+    }
+    var total = 0;
+    MARK_ORDER.forEach(function (s) {
+      groups[s].sort(function (a, b) { return Date.parse(data.marks[b].updated_at) - Date.parse(data.marks[a].updated_at); });
+      total += groups[s].length;
+      fill($(".m-list", section(s)), groups[s].map(item));
+      $(".m-none", section(s)).hidden = groups[s].length > 0;
+    });
+    catalog.forEach(function (c) {
+      if (!markStatus(data, c.key)) unmarked[c.badge ? "badge" : c.tier].push(item(c.key));
+    });
+    var left = 0;
+    Object.keys(unmarked).forEach(function (k) {
+      var box = $('[data-sub="' + k + '"]'), n = unmarked[k].length;
+      left += n;
+      fill($(".m-list", box), unmarked[k]);
+      $("small", box).textContent = n + " 個";
+      box.hidden = n === 0;
+    });
+    $("#unmarked-count").textContent = left + " 個";
+    $(".m-none", section("unmarked")).hidden = left > 0;
+    // 完全沒有標記時只留提示與「還沒標記」
+    $("#no-marks").hidden = total > 0;
+    MARK_ORDER.forEach(function (s) { section(s).hidden = total === 0; });
+    $("#summary").textContent = MARK_ORDER.map(function (s) { return MARK_LABELS[s] + " " + groups[s].length + " 個"; }).join("，");
+    refreshMarks(data);
+    // 其他分頁的變更可能搬動了焦點所在的列,搬完後把焦點放回去
+    if (focused && focused !== document.body && focused !== document.activeElement && focused.isConnected) {
+      focused.focus({ preventScroll: true });
+    }
+  }
+
+  // 標記後該列移到別的區塊;焦點移到原區塊的下一列(沒有下一列就上一列,整區空了就到標題)。
+  // 同時補償捲動,讓下一列的同一個選項剛好停在原本的位置,可以連續標記。
+  function onMark(btn, update) {
+    var li = btn.closest(".m-row"), box = btn.closest("[data-group]"), top = btn.getBoundingClientRect().top;
+    var name = btn.closest(".marks").dataset.repo;
+    var siblings = Array.prototype.slice.call(box.querySelectorAll(".m-row")), i = siblings.indexOf(li);
+    var next = siblings[i + 1] || siblings[i - 1];
+    update();
+    var target = next ? $('button.mark[data-status="' + btn.dataset.status + '"]', next)
+      : box.hidden ? $("#summary") : $("summary, h2", box);
+    target.focus({ preventScroll: true });
+    window.scrollBy({ top: target.getBoundingClientRect().top - top, behavior: "instant" });
+    var label = MARK_LABELS[markStatus(loadMarks(), name)];
+    $("#moved").textContent = label ? "已將 " + name + " 移到「" + label + "」" : "已取消 " + name + " 的標記";
+  }
+  // 標記後下一列會移到游標下,所以忽略連點的第二下與按住 Enter 的重複觸發,避免誤標下一個專案
+  document.addEventListener("click", function (e) {
+    if (e.detail > 1 && e.target.closest("button.mark")) e.stopImmediatePropagation();
+  }, true);
+  document.addEventListener("keydown", function (e) {
+    if (e.repeat && e.key === "Enter" && e.target.closest("button.mark")) e.preventDefault();
+  });
+
+  $("#mine").hidden = false;
+  initMarks(render, onMark);
+
+  // ---------- 備份 ----------
+  var msg = $("#backup-msg"), file = $("#import-file");
+  $("#export").addEventListener("click", function () {
+    var d = new Date(), a = document.createElement("a");
+    var url = URL.createObjectURL(new Blob([JSON.stringify(loadMarks(), null, 2)], { type: "application/json" }));
+    a.href = url;
+    a.download = "github_weekly_標記_" + dateText(d).replace(/\//g, "") + ".json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    msg.textContent = "已匯出";
+  });
+  $("#import").addEventListener("click", function () { file.click(); });
+  file.addEventListener("change", function () {
+    if (!file.files.length) return;
+    file.files[0].text().then(function (text) {
+      var r = importMarks(text);
+      render(loadMarks());
+      msg.textContent = "匯入完成：新增 " + r.added + " 筆，更新 " + r.updated + " 筆，略過 " + r.skipped + " 筆";
+    }).catch(function (e) { msg.textContent = e.message; });
+    file.value = "";
+  });
+})();
+</script>
+</body>
+</html>

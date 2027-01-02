@@ -34,7 +34,8 @@
 <nav class="tabs">
   <a href="index.html">本週精選</a>
   <a href="monthly.html">本月精選</a>
-  <a href="history.html" class="right on">推薦紀錄</a>
+  <a href="mine.html" class="right">我的清單</a>
+  <a href="history.html" class="on">推薦紀錄</a>
 </nav>
 
 <header class="top">
@@ -53,12 +54,12 @@
   <div>
     <dl class="rows">
       <dt>推薦安裝</dt>
-      <dd class="rec">{% for n, u in e.recommended %}<span class="sep"><a href="{{ u }}" target="_blank" rel="noopener">{{ n }}</a></span>{% else %}<span class="muted">這一期沒有推薦安裝的項目</span>{% endfor %}</dd>
+      <dd class="rec">{% for n, u, repo in e.recommended %}<span class="sep"><a href="{{ u }}" target="_blank" rel="noopener">{{ n }}</a><span class="mark-label" data-repo="{{ repo }}"></span></span>{% else %}<span class="muted">這一期沒有推薦安裝的項目</span>{% endfor %}</dd>
       <dt>精選</dt>
-      <dd>{% for n, u in e.featured %}<span class="sep"><a href="{{ u }}" target="_blank" rel="noopener">{{ n }}</a></span>{% endfor %}</dd>
+      <dd>{% for n, u, repo in e.featured %}<span class="sep"><a href="{{ u }}" target="_blank" rel="noopener">{{ n }}</a><span class="mark-label" data-repo="{{ repo }}"></span></span>{% endfor %}</dd>
       {% if e.maybe %}
       <dt class="faint">可能適合</dt>
-      <dd class="faint">{% for n, u in e.maybe %}<span class="sep"><a href="{{ u }}" target="_blank" rel="noopener">{{ n }}</a></span>{% endfor %}</dd>
+      <dd class="faint">{% for n, u, repo in e.maybe %}<span class="sep"><a href="{{ u }}" target="_blank" rel="noopener">{{ n }}</a><span class="mark-label" data-repo="{{ repo }}"></span></span>{% endfor %}</dd>
       {% endif %}
     </dl>
     <p class="go"><a href="archive/{{ e.pid }}.html">查看這一{{ "週" if group.type == "weekly" else "個月" }} ›</a></p>
@@ -73,5 +74,10 @@
   資料來源：GitHub Trending 與 GitHub API。「推薦安裝」需同時通過 AI 判斷與程式門檻；「可能適合」是速覽中門檻更嚴的提示，不是正式推薦。
 </footer>
 </div>
+
+<script>
+{% include "_marks.js.j2" %}
+initMarks(refreshMarks);
+</script>
 </body>
 </html>

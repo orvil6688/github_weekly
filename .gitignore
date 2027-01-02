@@ -4,6 +4,9 @@
 # 執行紀錄
 logs/
 
+# 回報存檔(公開 repo,不進版控)
+reports/
+
 # LLM 快取(雲端不保留,補跑靠 --fill-missing)
 data/cache/
 

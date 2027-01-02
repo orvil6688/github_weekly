@@ -1,0 +1,154 @@
+// 專案標記(有興趣／已安裝／沒興趣)的共用 JS:週頁、月頁、存檔頁、推薦紀錄、我的清單都 include 這一份。
+// 標記只存在這個瀏覽器的 localStorage,不上傳、不進 repo。畫面一律用 textContent 填字。
+var MARKS_KEY = "gw.marks.v1";
+var MARKS_BROKEN_KEY = "gw.marks.broken";
+var MARK_LABELS = { interested: "有興趣", installed: "已安裝", dismissed: "沒興趣" };
+var MARK_ORDER = ["interested", "installed", "dismissed"];
+
+function emptyMarks() { return { version: 1, marks: {} }; }
+
+// 檢查一筆標記;不符合格式(包含網址不是 https://github.com/ 開頭)時回傳 null
+function cleanMark(key, m) {
+  if (!m || typeof m !== "object" || typeof m.full_name !== "string" || typeof m.url !== "string") return null;
+  if (!/^[\w.-]+\/[\w.-]+$/.test(m.full_name) || m.full_name.toLowerCase() !== key.toLowerCase()) return null;
+  if (m.url.indexOf("https://github.com/") !== 0) return null;
+  if (m.status !== "" && MARK_ORDER.indexOf(m.status) === -1) return null;
+  var time = typeof m.updated_at === "string" ? Date.parse(m.updated_at) : NaN;
+  if (isNaN(time)) return null;
+  return { full_name: m.full_name, url: m.url, status: m.status, updated_at: new Date(time).toISOString() };
+}
+
+// 回傳 { data, skipped };整體格式不對時回傳 null
+function parseMarks(text) {
+  var raw;
+  try { raw = JSON.parse(text.replace(/^\uFEFF/, "")); } catch (e) { return null; }
+  if (!raw || raw.version !== 1 || !raw.marks || typeof raw.marks !== "object" || Array.isArray(raw.marks)) return null;
+  var data = emptyMarks(), skipped = 0;
+  Object.keys(raw.marks).forEach(function (key) {
+    var m = cleanMark(key, raw.marks[key]);
+    if (m) data.marks[key.toLowerCase()] = m; else skipped++;
+  });
+  return { data: data, skipped: skipped };
+}
+
+// 讀取;沒有資料、格式損壞或 localStorage 不可用時回傳空資料,不拋錯
+function loadMarks() {
+  try {
+    var text = localStorage.getItem(MARKS_KEY);
+    if (text === null) return emptyMarks();
+    var parsed = parseMarks(text);
+    // 有讀不懂的內容時,先把原字串另存一份,避免下次寫入後就找不回來
+    if (!parsed || parsed.skipped) localStorage.setItem(MARKS_BROKEN_KEY, text);
+    return parsed ? parsed.data : emptyMarks();
+  } catch (e) {
+    return emptyMarks();
+  }
+}
+
+function saveMarks(data) {
+  try {
+    localStorage.setItem(MARKS_KEY, JSON.stringify(data));
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
+// 點目前的狀態就取消(保留該筆、status 設為空字串)。寫入前重新讀取,避免多個分頁互相覆蓋
+function setMark(repo, status) {
+  var data = loadMarks(), key = repo.full_name.toLowerCase(), old = data.marks[key];
+  data.marks[key] = {
+    full_name: repo.full_name, url: repo.url,
+    status: old && old.status === status ? "" : status,
+    updated_at: new Date().toISOString()
+  };
+  return saveMarks(data);
+}
+
+// 合併匯入,逐筆比對,updated_at 較新者優先。檔案格式錯誤或無法儲存時拋出 Error,原資料不變
+function importMarks(json) {
+  var incoming = parseMarks(json);
+  if (!incoming) throw new Error("檔案格式不正確，原本的標記沒有變動。");
+  var data = loadMarks(), result = { added: 0, updated: 0, skipped: incoming.skipped };
+  Object.keys(incoming.data.marks).forEach(function (key) {
+    var now = data.marks[key], next = incoming.data.marks[key];
+    if (now && Date.parse(next.updated_at) <= Date.parse(now.updated_at)) { result.skipped++; return; }
+    if (now) result.updated++; else result.added++;
+    data.marks[key] = next;
+  });
+  if (!saveMarks(data)) throw new Error("這個瀏覽器無法儲存標記");
+  return result;
+}
+
+function markStatus(data, fullName) {
+  var m = data.marks[fullName.toLowerCase()];
+  return m ? m.status : "";
+}
+
+// 在 <div class="marks" data-repo data-url hidden> 裡放三個選項並顯示出來(沒有 JS 時整行維持隱藏)
+function buildMarks(el) {
+  el.setAttribute("role", "group");
+  el.setAttribute("aria-label", el.dataset.repo + " 的標記");
+  MARK_ORDER.forEach(function (status) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "mark";
+    b.dataset.status = status;
+    b.setAttribute("aria-pressed", "false");
+    b.textContent = MARK_LABELS[status];
+    el.appendChild(b);
+  });
+  el.hidden = false;
+}
+
+// 依資料更新整頁的標記選項與狀態文字;同一個 repo 出現多次時會一起更新
+function refreshMarks(data) {
+  document.querySelectorAll(".marks").forEach(function (el) {
+    var status = markStatus(data, el.dataset.repo);
+    el.querySelectorAll("button.mark").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.status === status ? "true" : "false");
+    });
+    var box = el.closest(".item, .q-row, .m-row");
+    if (box) box.classList.toggle("dismissed", status === "dismissed");
+  });
+  document.querySelectorAll(".mark-label").forEach(function (el) {
+    var label = MARK_LABELS[markStatus(data, el.dataset.repo)];
+    el.textContent = label ? "（" + label + "）" : "";
+  });
+}
+
+function markNotice(text) {
+  var el = document.querySelector(".mark-notice");
+  if (!el) {
+    el = document.createElement("div");
+    el.className = "mark-notice";
+    el.setAttribute("role", "alert");
+    document.body.appendChild(el);
+  }
+  el.textContent = text;
+  el.hidden = false;
+  clearTimeout(el._t);
+  el._t = setTimeout(function () { el.hidden = true; }, 5000);
+}
+
+// render(data):重畫標記。onMark(按鈕, 執行重畫的函式):可省略,我的清單用它處理移動後的焦點
+function initMarks(render, onMark) {
+  function update() { render(loadMarks()); }
+  document.querySelectorAll(".marks").forEach(buildMarks);
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("button.mark");
+    if (!btn) return;
+    var box = btn.closest(".marks");
+    if (!setMark({ full_name: box.dataset.repo, url: box.dataset.url }, btn.dataset.status)) {
+      markNotice("這個瀏覽器無法儲存標記");
+      return;
+    }
+    if (onMark) onMark(btn, update); else update();
+  });
+  // 其他分頁改了標記(key 為 null 代表整個被清空);按「上一頁」回來時也重新讀取
+  window.addEventListener("storage", function (e) {
+    if (e.key === MARKS_KEY || e.key === null) update();
+  });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) update(); });
+  update();
+}

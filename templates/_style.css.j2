@@ -23,7 +23,7 @@ a { color: var(--link); text-underline-offset: 3px; }
 
 /* ---------- 頁首 ---------- */
 nav.tabs { display: flex; gap: 28px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: .95rem; }
-nav.tabs a { color: var(--muted); text-decoration: none; padding: 4px 0; }
+nav.tabs a { color: var(--muted); text-decoration: none; padding: 4px 0; white-space: nowrap; }
 nav.tabs a.on { color: var(--ink); font-weight: bold; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
 nav.tabs a.right { margin-left: auto; }
 header.top { padding: 28px 0 18px; border-bottom: 3px double var(--rule); }
@@ -157,6 +157,34 @@ select.iselect option { color: var(--ink); background: var(--paper); }
 }
 .f-out { display: none !important; }
 .filter-empty { color: var(--muted); padding: 16px 0; margin: 0; }
+
+/* ---------- 我的標記:純文字,底線表示選中(外觀比照領域篩選,但 class 分開,避免互相觸發) ---------- */
+.marks { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; margin-top: 8px; font-size: .9rem; }
+.marks[hidden] { display: none; }
+.marks-title { color: var(--muted); }
+button.mark { font: inherit; background: none; border: 0; padding: 2px 0; color: var(--muted); cursor: pointer; }
+button.mark:hover { color: var(--ink); }
+button.mark[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.q-row .marks, .m-row .marks { margin-top: 2px; font-size: .8rem; }
+.dismissed .name:not(:hover), .dismissed .q-name:not(:hover) { color: var(--muted); }
+.mark-label { color: var(--muted); font-size: .8rem; font-weight: normal; }
+.mark-notice { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); padding: 8px 16px; background: var(--ink); color: var(--paper); font-size: .95rem; }
+.mark-notice[hidden] { display: none; }
+
+/* ---------- 我的清單 ---------- */
+html:has(body.mine) { overflow-anchor: none; }  /* 標記後的捲動位置由程式處理,不讓瀏覽器再調整一次 */
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.m-list { list-style: none; margin: 0; padding: 0; }
+.m-row { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: 0 24px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.m-link { font-size: .875rem; }
+.m-none { color: var(--muted); padding: 12px 0; margin: 0; }
+.m-sec { margin-top: 36px; }
+.m-sec > summary { width: auto; color: var(--ink); padding: 0 0 8px; border-bottom: 1px solid var(--ink); font-size: 1.3rem; }
+.m-sec > summary h2 { display: inline; margin: 0; font-size: inherit; font-weight: bold; }
+.m-sec small { margin-left: 10px; color: var(--muted); font-size: .875rem; font-weight: normal; }
+.m-sub { margin: 24px 0 0; padding-bottom: 6px; border-bottom: 1px solid var(--rule); font-size: 1rem; }
+.backup-note { margin: 12px 0; font-size: .95rem; }
+.backup { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: .8rem; }
 
 /* ---------- 手機 ---------- */
@@ -192,4 +220,9 @@ footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--rule);
   .q-row .q-gain { grid-column: 2; grid-row: 1; }
   .q-row .q-health { grid-column: 2; grid-row: 2; align-self: end; }
   label.switch { margin-left: 0; }
+  button.mark, .backup button.copy { min-height: 40px; }
+  .marks { margin-top: 2px; }
+  .m-row { grid-template-columns: minmax(0, 1fr); }
+  .m-row .marks { gap: 0 20px; }
 }
+@media (max-width: 360px) { nav.tabs { gap: 10px; font-size: .9rem; } }

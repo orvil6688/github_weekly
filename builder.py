@@ -3,6 +3,7 @@
 - site/index.html:最新一週
 - site/monthly.html:最新一個月(還沒有月資料時顯示說明頁)
 - site/archive/<期間>.html:每一週與每一個月各一頁(例如 2026-W43.html、2026-10.html)
+- site/history.html:推薦紀錄;site/mine.html:我的清單(標記存在瀏覽器,這裡只內嵌專案總目錄)
 
 所有資料嵌入 HTML、連結一律用相對路徑,本地雙擊與 GitHub Pages 都能用。
 """
@@ -182,6 +183,8 @@ EDIT_INTERESTS_URL = "https://github.com/orvil6688/github_weekly/edit/main/inter
 def _env(interests: dict, cfg: dict) -> Environment:
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html", "j2"]),
                       trim_blocks=True, lstrip_blocks=True)
+    # 內嵌 JSON 保留中文原字(預設會轉成 \uXXXX,檔案變大);<、>、& 仍由 tojson 跳脫
+    env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "separators": (",", ":")}
     env.globals.update(slot_label=lambda s: SLOT_LABELS.get(s, s), num=_num, period_gain=_period_gain,
                        health_class=_health_class, flag_class=_flag_class, specs=_specs, repo_wbr=_repo_wbr,
                        reason=lambda p, ptype: _reason(p, ptype, cfg),
@@ -224,7 +227,7 @@ def _history_entry(data: dict) -> dict:
         rng = _range(pid)
 
     def short(items):
-        return [(it["full_name"].split("/")[-1], it["url"]) for it in items]
+        return [(it["full_name"].split("/")[-1], it["url"], it["full_name"]) for it in items]
 
     projects, quick = data.get("projects", []), data.get("quick_picks", [])
     return {
@@ -233,6 +236,32 @@ def _history_entry(data: dict) -> dict:
         "featured": short(projects),
         "maybe": short([q for q in quick if (q.get("recommend") or {}).get("maybe_fit")]),
     }
+
+
+def _catalog(wdata: dict, mdata: dict) -> list[dict]:
+    """彙整所有期別的精選與速覽,同一個 repo(不分大小寫)只留一筆,內容取最近一期的版本。
+
+    依產生時間由新到舊走訪:第一次遇到的就是最新內容,較舊的期別只用來補 tier 與 badge。
+    回傳的順序因此也是由新到舊(同一期內先精選、後速覽),我的清單直接照這個順序顯示。
+    """
+    cat: dict[str, dict] = {}
+    periods = [*wdata.values(), *mdata.values()]
+    for data in sorted(periods, key=lambda d: d.get("generated_at") or "", reverse=True):
+        for tier, items in (("featured", data.get("projects", [])), ("quick", data.get("quick_picks", []))):
+            for it in items:
+                if not it["url"].startswith("https://github.com/"):
+                    continue
+                key = it["full_name"].lower()
+                entry = cat.setdefault(key, {
+                    "key": key, "full_name": it["full_name"], "url": it["url"],
+                    "one_liner": (it["intro"] if tier == "featured" else it).get("one_liner") or "",
+                    "category": it.get("category") or "", "tier": tier, "badge": False,
+                    "last_pid": _pid(data), "last_at": data.get("generated_at") or ""})
+                if tier == "featured":
+                    entry["tier"] = "featured"
+                if (it.get("recommend") or {}).get("badge"):
+                    entry["badge"] = True
+    return list(cat.values())
 
 
 def build_all() -> Path:
@@ -262,7 +291,9 @@ def build_all() -> Path:
          "entries": [_history_entry(mdata[m]) for m in reversed(months)]},
     ]
     (SITE / "history.html").write_text(env.get_template("history.html.j2").render(groups=groups), encoding="utf-8")
-    log.info("網頁已產生:index、monthly 與 %d 個存檔頁", len(weeks) + len(months))
+    (SITE / "mine.html").write_text(
+        env.get_template("mine.html.j2").render(catalog=_catalog(wdata, mdata)), encoding="utf-8")
+    log.info("網頁已產生:index、monthly、history、mine 與 %d 個存檔頁", len(weeks) + len(months))
     return SITE / "index.html"
 
 

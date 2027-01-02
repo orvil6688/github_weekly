@@ -15,7 +15,8 @@
 <nav class="tabs">
   <a href="{{ root }}index.html" class="{{ 'on' if ptype == 'weekly' and not is_archive }}">本週精選</a>
   <a href="{{ root }}monthly.html" class="{{ 'on' if ptype == 'monthly' and not is_archive }}">本月精選</a>
-  <a href="{{ root }}history.html" class="right">推薦紀錄</a>
+  <a href="{{ root }}mine.html" class="right">我的清單</a>
+  <a href="{{ root }}history.html">推薦紀錄</a>
 </nav>
 
 {% if not wd %}
@@ -84,6 +85,7 @@
     {% if rec.badge and rec.llm_reason %}<p class="reason">{{ rec.llm_reason }}</p>{% endif %}
     <p class="specs">{% for s in specs(pr) %}<span class="s-{{ s[1] }}">{{ s[0] }}</span>{% endfor %}</p>
     <p class="verdict"><b>值不值得試：</b>{{ pr.verdict }}</p>
+    <div class="marks" data-repo="{{ p.full_name }}" data-url="{{ p.url }}" hidden><span class="marks-title">我的標記</span></div>
 
     <details class="more">
       <summary>展開完整介紹</summary>
@@ -143,6 +145,7 @@
     {% if qr.maybe_fit or q.flags or q.risk_flag %}
     <div class="q-marks">{% if qr.maybe_fit %}<span class="maybe" title="{{ qr.llm_reason }}">可能適合</span>{% endif %}{% for f in q.flags or [] %}<span class="f-{{ flag_class(f) }}">{{ f }}</span>{% endfor %}{% if q.risk_flag %}<span class="c-caution">{{ q.risk_flag }}</span>{% endif %}</div>
     {% endif %}
+    <div class="marks" data-repo="{{ q.full_name }}" data-url="{{ q.url }}" hidden></div>
   </div>
   <div class="q-line">{{ q.one_liner }}</div>
   {% set qg = period_gain(q) %}
@@ -168,6 +171,10 @@
 </footer>
 </div>
 
+<script>
+{% include "_marks.js.j2" %}
+initMarks(refreshMarks);
+</script>
 <script>
 (function () {
   function fallbackCopy(text) {
